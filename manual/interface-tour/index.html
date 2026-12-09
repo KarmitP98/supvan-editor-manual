@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Interface Tour – Supvan Editor User Manual, Chapter 2</title><meta name="description" content="Tour of the Supvan Editor interface: menu bar, ribbon, quick tool row, Object panel, Favorites / Preview / Object / Variable panels, right-click menus and status bar."><link rel="canonical" href="https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="author" content="Supvan Editor community guide"><meta name="theme-color" content="#0e7c86"><meta name="color-scheme" content="light dark"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="Supvan Editor User Manual (unofficial)"><meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Interface Tour – Supvan Editor User Manual, Chapter 2"><meta property="og:description" content="Tour of the Supvan Editor interface: menu bar, ribbon, quick tool row, Object panel, Favorites / Preview / Object / Variable panels, right-click menus and status bar."><meta property="og:url" content="https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/"><meta property="og:image" content="https://karmitp98.github.io/supvan-editor-manual/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Interface Tour – Supvan Editor User Manual, Chapter 2"><meta name="twitter:description" content="Tour of the Supvan Editor interface: menu bar, ribbon, quick tool row, Object panel, Favorites / Preview / Object / Variable panels, right-click menus and status bar."><meta name="twitter:image" content="https://karmitp98.github.io/supvan-editor-manual/assets/og.png"><link rel="prefetch" href="../../manual/media-and-page-setup/"><style>:root{--t:#0e7c86;--i:#1d2733;--m:#55626f;--b:#fff;--p:#eaf5f6;--l:#cfdadd}@media(prefers-color-scheme:dark){:root{--t:#5cc4c9;--i:#e6edf0;--m:#a9b6bf;--b:#0f1519;--p:#16262b;--l:#2b3a41}}
+*{box-sizing:border-box}html{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--i);background:var(--b);scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0}
+a{color:var(--t)}a:hover{text-decoration:none}.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--t);color:#fff;padding:.4rem .8rem;z-index:9}
+header.site{border-bottom:1px solid var(--l);background:var(--p)}header.site div,main,footer div{max-width:50rem;margin:0 auto;padding:0 1rem}header.site div{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;padding-top:.6rem;padding-bottom:.6rem}
+header.site b a{color:var(--i);text-decoration:none}header.site nav a{margin-right:1rem;text-decoration:none;font-size:.95rem}
+main{padding-bottom:2rem}h1{font-size:2rem;line-height:1.2;color:var(--t);margin:.3rem 0 1rem}h2{font-size:1.4rem;margin:2.2rem 0 .6rem;padding-left:.7rem;border-left:4px solid var(--t)}h3{font-size:1.15rem;color:var(--t);margin:1.5rem 0 .4rem}
+.kicker{margin:1.5rem 0 0;text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--m)}.crumbs{font-size:.9rem;color:var(--m);margin-top:1rem}.crumbs a{color:var(--m)}
+a.pl{margin-left:.4rem;text-decoration:none;opacity:.35;font-weight:400}h2:hover a.pl,h3:hover a.pl{opacity:1}.tags{display:block;font-size:.8rem;margin:-.3rem 0 .6rem}.tags a,.chips a{display:inline-block;background:var(--p);border:1px solid var(--l);border-radius:1rem;padding:.05rem .6rem;margin:0 .3rem .3rem 0;text-decoration:none}.chips a{font-size:.95rem}
+p,ul,ol,dl{margin:0 0 1rem}ul,ol{padding-left:1.3rem}code,kbd{font:.9em Consolas,monospace;background:var(--p);border:1px solid var(--l);border-radius:3px;padding:0 .25em}
+.tw{overflow-x:auto;margin:0 0 1.2rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th{background:var(--t);color:#fff;text-align:left;padding:.4rem .6rem}td,th{vertical-align:top}td{padding:.4rem .6rem;border-bottom:1px solid var(--l)}tr:nth-child(even) td{background:var(--p)}
+figure{margin:1.2rem 0;text-align:center}figure img{max-width:100%;height:auto;border:1px solid var(--l);border-radius:4px}figcaption{font-size:.85rem;color:var(--m);font-style:italic;margin-top:.4rem}
+.note,.tip,.warn{padding:.7rem 1rem;border-left:5px solid;border-radius:3px;margin:1rem 0;font-size:.96rem}.note{background:#eef4fb;border-color:#3b7dd8}.tip{background:#eaf7ee;border-color:#2e9e57}.warn{background:#fdf1ea;border-color:#d9622b}@media(prefers-color-scheme:dark){.note{background:#14212f}.tip{background:#13261a}.warn{background:#2c1b12}}
+.note b,.tip b,.warn b{display:block;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em}.goal{background:var(--p);padding:.5rem .8rem;border-radius:3px}
+ol.steps{list-style:none;padding:0;counter-reset:s}ol.steps>li{counter-increment:s;position:relative;padding-left:2.2rem;margin-bottom:.6rem}ol.steps>li:before{content:counter(s);position:absolute;left:0;top:.1rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--t);color:var(--b);font-weight:700;font-size:.85rem;text-align:center;line-height:1.6rem}
+dt{font-weight:700;color:var(--t);margin-top:.6rem}dd{margin:0 0 .3rem 1rem}ul.index{list-style:none;padding:0;columns:2}
+nav.toc,details{border:1px solid var(--l);border-radius:6px;padding:.6rem 1rem;margin:1rem 0;background:var(--p)}summary{cursor:pointer;font-weight:600}nav.toc ol,details ol{margin:.5rem 0 0}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin:2rem 0;flex-wrap:wrap}.pn a{border:1px solid var(--l);border-radius:6px;padding:.5rem .9rem;text-decoration:none}
+a.btn{display:inline-block;background:var(--t);color:var(--b);padding:.6rem 1rem;border-radius:6px;text-decoration:none;margin:0 .4rem .5rem 0;font-weight:600}footer{border-top:1px solid var(--l);background:var(--p);font-size:.88rem;color:var(--m);padding:1rem 0}footer a{color:var(--m)}
+.lead{font-size:1.12rem}@media(max-width:34rem){h1{font-size:1.6rem}ul.index{columns:1}}@media print{header.site,.pn,footer nav{display:none}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"The Interface Tour","description":"Tour of the Supvan Editor interface: menu bar, ribbon, quick tool row, Object panel, Favorites / Preview / Object / Variable panels, right-click menus and status bar.","inLanguage":"en","datePublished":"2026-12-08","dateModified":"2026-12-08","url":"https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/","mainEntityOfPage":"https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/","image":"https://karmitp98.github.io/supvan-editor-manual/manual/img/main-receipt.webp","author":{"@type":"Organization","name":"Supvan Editor community guide (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/"},"publisher":{"@type":"Organization","name":"Supvan Editor community guide (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/"},"isPartOf":{"@type":"CreativeWork","name":"Supvan Editor User Manual (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/manual/","inLanguage":"en"},"about":{"@type":"SoftwareApplication","name":"SupvanEditor(E)","operatingSystem":"Windows","applicationCategory":"DesignApplication"},"proficiencyLevel":"Beginner","keywords":"Supvan Editor, SupvanEditor(E), SUPVAN T50 Pro, label printer software, table, shortcuts, import, multi-page, formatting, media, image, shapes, symbols, variables"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://karmitp98.github.io/supvan-editor-manual/"},{"@type":"ListItem","position":2,"name":"Manual","item":"https://karmitp98.github.io/supvan-editor-manual/manual/"},{"@type":"ListItem","position":3,"name":"Chapter 2: The Interface Tour","item":"https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/"}]}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div><b><a href="../../">Supvan Editor Manual</a></b><nav aria-label="Primary"><a href="../../manual/">Manual</a><a href="../../manual/topics/">Topics</a><a href="../../downloads/Supvan-Editor-User-Manual.pdf">PDF</a><a href="../../downloads/supvan-editor.skill">Claude skill</a><a href="https://github.com/KarmitP98/supvan-editor-manual">GitHub</a></nav></div></header><main id="main"><p class="crumbs"><a href="../../">Home</a> › <a href="../../manual/">Manual</a> › Chapter 2</p><article><p class="kicker">Chapter 2</p><h1 id="ch2">The Interface Tour</h1><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#ch2-1">2.1 The menu bar</a></li><li><a href="#ch2-2">2.2 The ribbon</a></li><li><a href="#ch2-3">2.3 The quick tool row</a></li><li><a href="#ch2-4">2.4 The Object panel</a></li><li><a href="#ch2-5">2.5 The right-hand panels</a></li><li><a href="#ch2-6">2.6 Right-click menus</a></li><li><a href="#ch2-7">2.7 The status bar</a></li></ol></details></nav>
+<p>The window has six regions. The next figure shows the sample receipt in the main window.</p>
+<figure id="fig-2-1"><img src="../../manual/img/main-receipt.webp" width="1456" height="819" alt="The main window with the FRESHMART sample label." loading="lazy" decoding="async"><figcaption>Figure 2.1 – The main window with the FRESHMART sample label.</figcaption></figure>
+<div class="tw"><table class="ref"><thead><tr><th style="width:8mm">#</th><th style="width:38mm">Region</th><th>Purpose</th></tr></thead>
+<tr><td>1</td><td>Menu bar</td><td>File, Edit, Views, Insert, Layout, Table, Help.</td></tr>
+<tr><td>2</td><td>Ribbon</td><td>Print and file icons, Media, Text formatting, Layout, Align, Table groups.</td></tr>
+<tr><td>3</td><td>Quick tool row</td><td>Selection arrow, Text, Line, Shape, Table, cut/copy/paste, undo/redo, delete and more.</td></tr>
+<tr><td>4</td><td>Object panel (left)</td><td>Fifteen insert tools.</td></tr>
+<tr><td>5</td><td>Canvas (centre)</td><td>The label page with millimetre rulers and a floating align bar at the right edge.</td></tr>
+<tr><td>6</td><td>Right-hand panel</td><td>Four tabs: Favorites, Preview (pages), Object, Variable.</td></tr>
+<tr><td>7</td><td>Status bar</td><td>Printer model, zoom out/in and zoom percentage.</td></tr>
+</table></div>
+
+<h2 id="ch2-1">2.1 The menu bar <a class="pl" href="#ch2-1" aria-label="Permalink to 2.1 The menu bar">#</a></h2>
+<h3 id="file">File <a class="pl" href="#file" aria-label="Permalink to File">#</a></h3>
+<figure id="fig-2-2"><img src="../../manual/img/menu-file-0-8-310x250.webp" width="310" height="250" alt="The File menu." loading="lazy" decoding="async"><figcaption>Figure 2.2 – The File menu.</figcaption></figure>
+<div class="tw"><table class="ref"><thead><tr><th style="width:40mm">Item</th><th>What it does</th></tr></thead>
+<tr><td>New (<kbd>Ctrl</kbd>+<kbd>N</kbd>)</td><td>Starts a new label document. You are asked whether to save a changed document first.</td></tr>
+<tr><td>Open (<kbd>Ctrl</kbd>+<kbd>O</kbd>)</td><td>Opens an existing <code>.sef</code> label file.</td></tr>
+<tr><td>Import</td><td>Submenu: Import Excel, Import Word, Import TXT, Import PDF.</td></tr>
+<tr><td>Save / Save as</td><td>Saves the document or saves a copy under a new name.</td></tr>
+<tr><td>Setting(M)…</td><td>Opens the Media option dialog (label type, size, margins, orientation).</td></tr>
+<tr><td>Print preview(P)…</td><td>Opens a separate preview window. Safe – nothing is printed.</td></tr>
+<tr><td>Print(P)…</td><td>Prints. Use only when ready.</td></tr>
+<tr><td>Recent files</td><td>List of recently opened labels.</td></tr>
+<tr><td>Exit</td><td>Closes the program.</td></tr>
+</table></div>
+<figure id="fig-2-3"><img src="../../manual/img/menu-file-import-0-8-310x250.webp" width="310" height="250" alt="File > Import submenu." loading="lazy" decoding="async"><figcaption>Figure 2.3 – File &gt; Import submenu.</figcaption></figure>
+<h3 id="edit">Edit <a class="pl" href="#edit" aria-label="Permalink to Edit">#</a></h3>
+<figure id="fig-2-4"><img src="../../manual/img/menu-edit-40-30-240x250.webp" width="240" height="250" alt="The Edit menu." loading="lazy" decoding="async"><figcaption>Figure 2.4 – The Edit menu.</figcaption></figure>
+<div class="tw"><table class="ref"><thead><tr><th style="width:40mm">Item</th><th>What it does</th></tr></thead>
+<tr><td>Undo / Redo</td><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes. The menu lists <kbd>Ctrl</kbd>+<kbd>Y</kbd> for Redo; <kbd>Ctrl</kbd>+<kbd>R</kbd> was also observed to work.</td></tr>
+<tr><td>All</td><td>Selects every object on the page (<kbd>Ctrl</kbd>+<kbd>A</kbd>).</td></tr>
+<tr><td>Copy / Cut / Paste</td><td>Standard clipboard operations.</td></tr>
+<tr><td>Copy To</td><td>Copies the selected object to <b>Other Page</b> or to all <b>Follow-up page</b>s.</td></tr>
+<tr><td>Delete</td><td>Removes the selected object.</td></tr>
+<tr><td>Find / Replace</td><td><kbd>Ctrl</kbd>+<kbd>F</kbd> and <kbd>Ctrl</kbd>+<kbd>H</kbd> search and replace label text.</td></tr>
+<tr><td>Invert colors</td><td>Inverts black/white of the selection.</td></tr>
+</table></div>
+<h3 id="views">Views <a class="pl" href="#views" aria-label="Permalink to Views">#</a></h3>
+<figure id="fig-2-5"><img src="../../manual/img/menu-views-100-30-260x115.webp" width="260" height="115" alt="The Views menu." loading="lazy" decoding="async"><figcaption>Figure 2.5 – The Views menu.</figcaption></figure>
+<div class="tw"><table class="ref"><thead><tr><th style="width:40mm">Item</th><th>What it does</th></tr></thead>
+<tr><td>Toolbar</td><td>Shows or hides ribbon groups: Media, Text, Layout, Table, DIY.</td></tr>
+<tr><td>Label size</td><td>Toggles the label-size indicator (check mark).</td></tr>
+<tr><td>Zoom</td><td>Sets the canvas zoom (for example 100%, 200%, 400%).</td></tr>
+<tr><td>Management</td><td>Rename, Add to favorites, Lock, Unlock for the selected object.</td></tr>
+</table></div>
+<figure id="fig-2-6"><img src="../../manual/img/menu-views-toolbar-100-30-260x115.webp" width="260" height="115" alt="Views > Toolbar: each ribbon group can be switched on or off." loading="lazy" decoding="async"><figcaption>Figure 2.6 – Views &gt; Toolbar: each ribbon group can be switched on or off.</figcaption></figure>
+<h3 id="insert">Insert <a class="pl" href="#insert" aria-label="Permalink to Insert">#</a></h3>
+<figure id="fig-2-7"><img src="../../manual/img/menu-insert-140-30-170x235.webp" width="170" height="235" alt="The Insert menu." loading="lazy" decoding="async"><figcaption>Figure 2.7 – The Insert menu.</figcaption></figure>
+<p>Text, Arrange Text, Bar Code, Decorative Frame, Table; then Line, Shape, Picture; then Symbol, Date and Time, SEQ. Each entry begins the same flow as the matching tool in the Object panel.</p>
+<h3 id="layout">Layout <a class="pl" href="#layout" aria-label="Permalink to Layout">#</a></h3>
+<figure id="fig-2-8"><img src="../../manual/img/menu-layout-180-30-150x150.webp" width="150" height="150" alt="The Layout menu." loading="lazy" decoding="async"><figcaption>Figure 2.8 – The Layout menu.</figcaption></figure>
+<p><b>New page</b> / <b>Delete page</b>, <b>Align</b>, <b>Order</b>, <b>Apply</b>, <b>Rotate</b> and <b>Group</b> – detailed in Chapters <a href="../../manual/formatting-and-positioning/">5</a> and 7.</p>
+<h3 id="table-and-help">Table and Help <a class="pl" href="#table-and-help" aria-label="Permalink to Table and Help">#</a></h3>
+<figure id="fig-2-9"><img src="../../manual/img/menu-table-230-30-150x150.webp" width="150" height="150" alt="The Table menu (items are active only while a table is selected)." loading="lazy" decoding="async"><figcaption>Figure 2.9 – The Table menu (items are active only while a table is selected).</figcaption></figure>
+<p>The Table menu offers <b>Insert</b>, <b>Delete</b>, <b>Row height</b>, <b>Column width</b>, <b>Merger cells</b>, <b>Split cells</b> and <b>Table attributes</b>.</p>
+<figure id="fig-2-10"><img src="../../manual/img/menu-help-270-30-180x75.webp" width="180" height="75" alt="The Help menu." loading="lazy" decoding="async"><figcaption>Figure 2.10 – The Help menu.</figcaption></figure>
+<p><b>Version update</b> checks for a newer editor, <b>About</b> shows version information and <b>Language</b> switches the interface language.</p>
+
+<h2 id="ch2-2">2.2 The ribbon <a class="pl" href="#ch2-2" aria-label="Permalink to 2.2 The ribbon">#</a></h2>
+<div class="tw"><table class="ref"><thead><tr><th style="width:36mm">Group</th><th>Controls</th></tr></thead>
+<tr><td>Print / file icons</td><td>Large printer icon (starts printing – avoid casual clicks) and small file icons for new/open/save/preview.</td></tr>
+<tr><td>Media</td><td>Shows the current media type (for example <b>Solid Label</b>), size code (for example <b>T53135E</b>) and length (<b>Auto</b> or a value). Opens the Media option dialog.</td></tr>
+<tr><td>Text</td><td>Font name, size, <b>B</b> <i>I</i> <u>U</u>, font colour, <b>A+</b>/<b>A−</b> (grow/shrink), character spacing, line spacing, left/centre/right/justify, superscript/subscript, character scale %.</td></tr>
+<tr><td>Layout</td><td>Large Layout button for rotate and arrangement actions.</td></tr>
+<tr><td>Align</td><td>Eight alignment icons and an <b>Align</b> drop-down to align objects to each other or to the label.</td></tr>
+<tr><td>Table</td><td>Large Table button plus row/column/merge icons.</td></tr>
+</table></div>
+<div class="tip"><b>Tip</b>If the toolbar looks crowded or a group is missing, check <b>Views &gt; Toolbar</b>.</div>
+
+<h2 id="ch2-3">2.3 The quick tool row <a class="pl" href="#ch2-3" aria-label="Permalink to 2.3 The quick tool row">#</a></h2>
+<p>Below the ribbon, a thin row holds the <b>selection arrow</b>, the <b>A</b> text tool (with drop-down), line and shape tools, a table tool, cut/copy/paste, undo/redo, delete, and further icons for text options and grid. The <b>A</b> tool is the fastest way to place text: click <b>A</b>, click the spot on the page where the text should start and type.</p>
+
+<h2 id="ch2-4">2.4 The Object panel <a class="pl" href="#ch2-4" aria-label="Permalink to 2.4 The Object panel">#</a></h2>
+<p>The panel on the left lists the insert tools. Click a tool, then click the page. Tools that need information open a dialog first.</p>
+<div class="tw"><table class="ref"><thead><tr><th style="width:36mm">Tool</th><th>Result</th><th style="width:20mm">Chapter</th></tr></thead>
+<tr><td>Text</td><td>A text box.</td><td>4.1</td></tr>
+<tr><td>Arrange Text</td><td>Text laid out along a path/arrangement.</td><td>4.2</td></tr>
+<tr><td>Decorative Frame</td><td>A border from a style gallery.</td><td>4.4</td></tr>
+<tr><td>Bar Code</td><td>A barcode or 2D code.</td><td>4.3</td></tr>
+<tr><td>SEQ</td><td>An auto-incrementing number.</td><td>4.9</td></tr>
+<tr><td>Date and Time</td><td>A formatted date/time.</td><td>4.8</td></tr>
+<tr><td>Image</td><td>A picture file.</td><td>4.6</td></tr>
+<tr><td>Table</td><td>A grid of cells.</td><td>4.5</td></tr>
+<tr><td>Identification</td><td>Safety / ID symbol library.</td><td>4.7</td></tr>
+<tr><td>Symbol</td><td>Punctuation, unit, maths, number, special characters.</td><td>4.7</td></tr>
+<tr><td>Straight line</td><td>Drag to draw a line.</td><td>4.10</td></tr>
+<tr><td>Curve</td><td>A freeform curve.</td><td>4.10</td></tr>
+<tr><td>Excel</td><td>Bind data from a spreadsheet.</td><td>4.11</td></tr>
+<tr><td>AI Image Recognition</td><td>Choose an image for recognition.</td><td>4.12</td></tr>
+<tr><td>Industry Templates</td><td>Ready-made layouts.</td><td>4.13</td></tr>
+</table></div>
+
+<h2 id="ch2-5">2.5 The right-hand panels <a class="pl" href="#ch2-5" aria-label="Permalink to 2.5 The right-hand panels">#</a></h2>
+<p>Four vertical tabs sit at the right edge: <b>Favorites</b>, <b>Preview</b>, <b>Object</b> and <b>Variable</b>.</p>
+<div style="display:flex; gap:6mm; align-items:flex-start;">
+<div style="flex:1"><figure id="fig-2-11"><img src="../../manual/img/panel-pages-1210-112-240x650.webp" width="240" height="650" alt="Preview tab: page thumbnails, &quot;Repeat*1&quot; and New / Copy / Delete." loading="lazy" decoding="async"><figcaption>Figure 2.11 – Preview tab: page thumbnails, "Repeat*1" and New / Copy / Delete.</figcaption></figure></div>
+<div style="flex:1"><figure id="fig-2-12"><img src="../../manual/img/panel-object-1210-112-240x650.webp" width="240" height="650" alt="Object tab: objects on the page with Top / Bottom / Delete." loading="lazy" decoding="async"><figcaption>Figure 2.12 – Object tab: objects on the page with Top / Bottom / Delete.</figcaption></figure></div>
+<div style="flex:1"><figure id="fig-2-13"><img src="../../manual/img/panel-variable-1210-112-240x650.webp" width="240" height="650" alt="Variable tab: Named, Object and Script variables." loading="lazy" decoding="async"><figcaption>Figure 2.13 – Variable tab: Named, Object and Script variables.</figcaption></figure></div>
+</div>
+<div class="tw"><table class="ref"><thead><tr><th style="width:32mm">Tab</th><th>Use</th></tr></thead>
+<tr><td>Favorites</td><td>A shelf of saved objects. <b>Add to favorites</b> saves the selection; <b>Rename</b> and <b>Delete</b> manage entries.</td></tr>
+<tr><td>Preview</td><td>The page list. Click a thumbnail to jump to that page. <b>Repeat*N</b> is the number of copies of that page. <b>New</b>, <b>Copy</b>, <b>Delete</b> manage pages.</td></tr>
+<tr><td>Object</td><td>Every object on the current page as a preview tile – useful to select objects hidden behind others. <b>Top</b> and <b>Bottom</b> change stacking; <b>Delete</b> removes.</td></tr>
+<tr><td>Variable</td><td>Tree of <b>Named Variable</b>, <b>Object Variable</b> and <b>Script Variable</b> entries available to bind object data (Chapter <a href="../../manual/variables-and-data/">6</a>).</td></tr>
+</table></div>
+<figure id="fig-2-14"><img src="../../manual/img/panel-favorites-1213-115-243x330.webp" width="243" height="330" alt="Favorites tab, empty: the Add to favorites header with Rename and Delete below the list." loading="lazy" decoding="async"><figcaption>Figure 2.14 – Favorites tab, empty: the Add to favorites header with Rename and Delete below the list.</figcaption></figure>
+<p>Right-click an object and choose <b>Add to favorites(F)</b> to store it for reuse; the Favorites tab starts empty.</p>
+<h2 id="ch2-6">2.6 Right-click menus <a class="pl" href="#ch2-6" aria-label="Permalink to 2.6 Right-click menus">#</a></h2>
+<p>Right-clicking an object shows its context menu.</p>
+<figure id="fig-2-15"><img src="../../manual/img/ctx-text-180-165-300x320.webp" width="300" height="320" alt="Context menu of a text object." loading="lazy" decoding="async"><figcaption>Figure 2.15 – Context menu of a text object.</figcaption></figure>
+<div class="tw"><table class="ref"><thead><tr><th style="width:36mm">Item</th><th>Meaning</th></tr></thead>
+<tr><td>Cut / Copy / Paste / Delete</td><td>Clipboard and removal.</td></tr>
+<tr><td>Copy To</td><td>Copy to other or follow-up pages.</td></tr>
+<tr><td>Empty cell</td><td>Clears a table cell (greyed for non-table objects).</td></tr>
+<tr><td>Add to favorites</td><td>Stores the object in the Favorites tab.</td></tr>
+<tr><td>Apply</td><td>Apply the object's attributes to other pages.</td></tr>
+<tr><td>Bind Variable</td><td>Connect the object's data to a variable.</td></tr>
+<tr><td>Lock / Unlock</td><td>Prevents or allows accidental moves.</td></tr>
+<tr><td>Adaptive</td><td>Fits the object to its content.</td></tr>
+<tr><td>Group / Order</td><td>Grouping and stacking order.</td></tr>
+<tr><td>Attributes(P)</td><td>Opens the object's properties dialog.</td></tr>
+</table></div>
+<h2 id="ch2-7">2.7 The status bar <a class="pl" href="#ch2-7" aria-label="Permalink to 2.7 The status bar">#</a></h2>
+<p>The status bar shows <b>Current printer model: T50 Pro</b> and, at the right, the zoom controls (<b>−</b>, <b>+</b>, <b>100%</b>).</p>
+
+</article><h2 id="related-topics">Related topics</h2><p class="chips"><a href="../../manual/topics/#table" rel="tag">#table</a><a href="../../manual/topics/#shortcuts" rel="tag">#shortcuts</a><a href="../../manual/topics/#import" rel="tag">#import</a><a href="../../manual/topics/#multi-page" rel="tag">#multi-page</a><a href="../../manual/topics/#formatting" rel="tag">#formatting</a><a href="../../manual/topics/#media" rel="tag">#media</a><a href="../../manual/topics/#image" rel="tag">#image</a><a href="../../manual/topics/#shapes" rel="tag">#shapes</a><a href="../../manual/topics/#symbols" rel="tag">#symbols</a><a href="../../manual/topics/#variables" rel="tag">#variables</a></p><div class="pn"><a href="../../manual/getting-started/" rel="prev">← Chapter 1: Getting Started</a><a href="../../manual/media-and-page-setup/" rel="next">Chapter 3: Media and Page Setup →</a></div><nav class="toc" aria-label="On this page"><details><summary>Contents of the manual</summary><ol><li><a href="../../manual/">About this manual</a></li><li><a href="../../manual/getting-started/">Chapter 1: Getting Started</a></li><li><a href="../../manual/interface-tour/">Chapter 2: The Interface Tour</a></li><li><a href="../../manual/media-and-page-setup/">Chapter 3: Media and Page Setup</a></li><li><a href="../../manual/objects/">Chapter 4: Objects: Everything You Can Insert</a></li><li><a href="../../manual/formatting-and-positioning/">Chapter 5: Formatting, Alignment and Positioning</a></li><li><a href="../../manual/variables-and-data/">Chapter 6: Variables and Data</a></li><li><a href="../../manual/multiple-pages-and-batches/">Chapter 7: Multiple Pages and Batches</a></li><li><a href="../../manual/print-preview-and-printing/">Chapter 8: Print Preview and Printing</a></li><li><a href="../../manual/saving-and-importing/">Chapter 9: Saving, Opening and Importing</a></li><li><a href="../../manual/recipes/">Chapter 10: Recipes</a></li><li><a href="../../manual/shortcuts-and-quirks/">Chapter 11: Tips, Shortcuts and Known Quirks</a></li><li><a href="../../manual/troubleshooting/">Chapter 12: Troubleshooting</a></li><li><a href="../../manual/glossary/">Appendix A: Glossary</a></li><li><a href="../../manual/menu-reference/">Appendix B: Complete Menu Reference</a></li><li><a href="../../manual/sources/">Appendix C: Sources and Further Reading</a></li><li><a href="../../manual/index-of-terms/">Appendix D: Index</a></li><li><a href="../../manual/topics/">Browse by topic</a></li></ol></details></nav></main><footer><div><nav aria-label="Footer"><a href="../../">Home</a> · <a href="../../manual/">Manual</a> · <a href="../../manual/topics/">Topics</a> · <a href="../../downloads/Supvan-Editor-User-Manual.pdf">PDF (79 pages)</a> · <a href="../../downloads/supvan-editor.skill">Claude skill</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">Sitemap</a></nav><p>Unofficial community guide, not affiliated with or endorsed by the manufacturer. SUPVAN and T50 Pro are names of their respective owners. All sample data is fictional. Last updated <time datetime="2026-12-08">8 December 2026</time>.</p></div></footer></body></html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recipes – Supvan Editor User Manual, Chapter 10</title><meta name="description" content="Ten step-by-step Supvan Editor recipes: media setup, titles, dividers, dates, tables, EAN-13 barcodes, SEQ receipt numbers, exact positioning, 25-page copies and preview."><link rel="canonical" href="https://karmitp98.github.io/supvan-editor-manual/manual/recipes/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="author" content="Supvan Editor community guide"><meta name="theme-color" content="#0e7c86"><meta name="color-scheme" content="light dark"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="Supvan Editor User Manual (unofficial)"><meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:title" content="Recipes – Supvan Editor User Manual, Chapter 10"><meta property="og:description" content="Ten step-by-step Supvan Editor recipes: media setup, titles, dividers, dates, tables, EAN-13 barcodes, SEQ receipt numbers, exact positioning, 25-page copies and preview."><meta property="og:url" content="https://karmitp98.github.io/supvan-editor-manual/manual/recipes/"><meta property="og:image" content="https://karmitp98.github.io/supvan-editor-manual/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Recipes – Supvan Editor User Manual, Chapter 10"><meta name="twitter:description" content="Ten step-by-step Supvan Editor recipes: media setup, titles, dividers, dates, tables, EAN-13 barcodes, SEQ receipt numbers, exact positioning, 25-page copies and preview."><meta name="twitter:image" content="https://karmitp98.github.io/supvan-editor-manual/assets/og.png"><link rel="prefetch" href="../../manual/shortcuts-and-quirks/"><style>:root{--t:#0e7c86;--i:#1d2733;--m:#55626f;--b:#fff;--p:#eaf5f6;--l:#cfdadd}@media(prefers-color-scheme:dark){:root{--t:#5cc4c9;--i:#e6edf0;--m:#a9b6bf;--b:#0f1519;--p:#16262b;--l:#2b3a41}}
+*{box-sizing:border-box}html{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--i);background:var(--b);scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0}
+a{color:var(--t)}a:hover{text-decoration:none}.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--t);color:#fff;padding:.4rem .8rem;z-index:9}
+header.site{border-bottom:1px solid var(--l);background:var(--p)}header.site div,main,footer div{max-width:50rem;margin:0 auto;padding:0 1rem}header.site div{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;padding-top:.6rem;padding-bottom:.6rem}
+header.site b a{color:var(--i);text-decoration:none}header.site nav a{margin-right:1rem;text-decoration:none;font-size:.95rem}
+main{padding-bottom:2rem}h1{font-size:2rem;line-height:1.2;color:var(--t);margin:.3rem 0 1rem}h2{font-size:1.4rem;margin:2.2rem 0 .6rem;padding-left:.7rem;border-left:4px solid var(--t)}h3{font-size:1.15rem;color:var(--t);margin:1.5rem 0 .4rem}
+.kicker{margin:1.5rem 0 0;text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--m)}.crumbs{font-size:.9rem;color:var(--m);margin-top:1rem}.crumbs a{color:var(--m)}
+a.pl{margin-left:.4rem;text-decoration:none;opacity:.35;font-weight:400}h2:hover a.pl,h3:hover a.pl{opacity:1}.tags{display:block;font-size:.8rem;margin:-.3rem 0 .6rem}.tags a,.chips a{display:inline-block;background:var(--p);border:1px solid var(--l);border-radius:1rem;padding:.05rem .6rem;margin:0 .3rem .3rem 0;text-decoration:none}.chips a{font-size:.95rem}
+p,ul,ol,dl{margin:0 0 1rem}ul,ol{padding-left:1.3rem}code,kbd{font:.9em Consolas,monospace;background:var(--p);border:1px solid var(--l);border-radius:3px;padding:0 .25em}
+.tw{overflow-x:auto;margin:0 0 1.2rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th{background:var(--t);color:#fff;text-align:left;padding:.4rem .6rem}td,th{vertical-align:top}td{padding:.4rem .6rem;border-bottom:1px solid var(--l)}tr:nth-child(even) td{background:var(--p)}
+figure{margin:1.2rem 0;text-align:center}figure img{max-width:100%;height:auto;border:1px solid var(--l);border-radius:4px}figcaption{font-size:.85rem;color:var(--m);font-style:italic;margin-top:.4rem}
+.note,.tip,.warn{padding:.7rem 1rem;border-left:5px solid;border-radius:3px;margin:1rem 0;font-size:.96rem}.note{background:#eef4fb;border-color:#3b7dd8}.tip{background:#eaf7ee;border-color:#2e9e57}.warn{background:#fdf1ea;border-color:#d9622b}@media(prefers-color-scheme:dark){.note{background:#14212f}.tip{background:#13261a}.warn{background:#2c1b12}}
+.note b,.tip b,.warn b{display:block;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em}.goal{background:var(--p);padding:.5rem .8rem;border-radius:3px}
+ol.steps{list-style:none;padding:0;counter-reset:s}ol.steps>li{counter-increment:s;position:relative;padding-left:2.2rem;margin-bottom:.6rem}ol.steps>li:before{content:counter(s);position:absolute;left:0;top:.1rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--t);color:var(--b);font-weight:700;font-size:.85rem;text-align:center;line-height:1.6rem}
+dt{font-weight:700;color:var(--t);margin-top:.6rem}dd{margin:0 0 .3rem 1rem}ul.index{list-style:none;padding:0;columns:2}
+nav.toc,details{border:1px solid var(--l);border-radius:6px;padding:.6rem 1rem;margin:1rem 0;background:var(--p)}summary{cursor:pointer;font-weight:600}nav.toc ol,details ol{margin:.5rem 0 0}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin:2rem 0;flex-wrap:wrap}.pn a{border:1px solid var(--l);border-radius:6px;padding:.5rem .9rem;text-decoration:none}
+a.btn{display:inline-block;background:var(--t);color:var(--b);padding:.6rem 1rem;border-radius:6px;text-decoration:none;margin:0 .4rem .5rem 0;font-weight:600}footer{border-top:1px solid var(--l);background:var(--p);font-size:.88rem;color:var(--m);padding:1rem 0}footer a{color:var(--m)}
+.lead{font-size:1.12rem}@media(max-width:34rem){h1{font-size:1.6rem}ul.index{columns:1}}@media print{header.site,.pn,footer nav{display:none}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Recipes","description":"Ten step-by-step Supvan Editor recipes: media setup, titles, dividers, dates, tables, EAN-13 barcodes, SEQ receipt numbers, exact positioning, 25-page copies and preview.","inLanguage":"en","datePublished":"2026-12-08","dateModified":"2026-12-08","url":"https://karmitp98.github.io/supvan-editor-manual/manual/recipes/","mainEntityOfPage":"https://karmitp98.github.io/supvan-editor-manual/manual/recipes/","image":"https://karmitp98.github.io/supvan-editor-manual/manual/img/main-receipt.webp","author":{"@type":"Organization","name":"Supvan Editor community guide (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/"},"publisher":{"@type":"Organization","name":"Supvan Editor community guide (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/"},"isPartOf":{"@type":"CreativeWork","name":"Supvan Editor User Manual (unofficial)","url":"https://karmitp98.github.io/supvan-editor-manual/manual/","inLanguage":"en"},"about":{"@type":"SoftwareApplication","name":"SupvanEditor(E)","operatingSystem":"Windows","applicationCategory":"DesignApplication"},"proficiencyLevel":"Beginner","keywords":"Supvan Editor, SupvanEditor(E), SUPVAN T50 Pro, label printer software, media, recipes, date-and-time, table, barcode, seq, multi-page"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://karmitp98.github.io/supvan-editor-manual/"},{"@type":"ListItem","position":2,"name":"Manual","item":"https://karmitp98.github.io/supvan-editor-manual/manual/"},{"@type":"ListItem","position":3,"name":"Chapter 10: Recipes","item":"https://karmitp98.github.io/supvan-editor-manual/manual/recipes/"}]}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div><b><a href="../../">Supvan Editor Manual</a></b><nav aria-label="Primary"><a href="../../manual/">Manual</a><a href="../../manual/topics/">Topics</a><a href="../../downloads/Supvan-Editor-User-Manual.pdf">PDF</a><a href="../../downloads/supvan-editor.skill">Claude skill</a><a href="https://github.com/KarmitP98/supvan-editor-manual">GitHub</a></nav></div></header><main id="main"><p class="crumbs"><a href="../../">Home</a> › <a href="../../manual/">Manual</a> › Chapter 10</p><article><p class="kicker">Chapter 10</p><h1 id="ch10">Recipes</h1><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#recipe-1-set-up-media-and-orientation">Recipe 1: Set up media and orientation</a></li><li><a href="#recipe-2-add-a-title-with-the-quick-text-tool">Recipe 2: Add a title with the quick Text tool</a></li><li><a href="#recipe-3-draw-a-divider-line">Recipe 3: Draw a divider line</a></li><li><a href="#recipe-4-insert-a-date-and-time">Recipe 4: Insert a date and time</a></li><li><a href="#recipe-5-insert-and-fill-a-table">Recipe 5: Insert and fill a table</a></li><li><a href="#recipe-6-add-an-ean-13-barcode">Recipe 6: Add an EAN-13 barcode</a></li><li><a href="#recipe-7-add-an-auto-incrementing-receipt-number-with-seq">Recipe 7: Add an auto-incrementing receipt number with SEQ</a></li><li><a href="#recipe-8-move-or-position-an-object-precisely">Recipe 8: Move or position an object precisely</a></li><li><a href="#recipe-9-make-25-copies-or-pages-and-use-copy-to-follow-up-page">Recipe 9: Make 25 copies or pages and use Copy To > Follow-up page</a></li><li><a href="#recipe-10-preview-before-printing">Recipe 10: Preview before printing</a></li></ol></details></nav>
+
+<p>The ten recipes below build a demo grocery receipt label for the fictitious shop FRESHMART (address: 12 Sample Street, barcode EAN 4006381333931). Each recipe stands alone, but they follow a natural order. Allow 3 to 5 seconds after each click, because the editor redraws slowly.</p>
+
+<figure id="fig-10-1"><img src="../../manual/img/main-receipt.webp" width="1456" height="819" alt="The finished FRESHMART demo label in the main window." loading="lazy" decoding="async"><figcaption>Figure 10.1 – The finished FRESHMART demo label in the main window.</figcaption></figure>
+
+<h2 id="recipe-1-set-up-media-and-orientation">Recipe 1: Set up media and orientation <a class="pl" href="#recipe-1-set-up-media-and-orientation" aria-label="Permalink to Recipe 1: Set up media and orientation">#</a></h2><span class="tags"><a href="../../manual/topics/#media" rel="tag">#media</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Choose the label type, size and orientation before designing.</p>
+<ol class="steps">
+<li>Click the <b>Media</b> group in the ribbon, or choose <b>File &gt; Settings(M)...</b>. Wait several seconds for the Media option dialog.</li>
+<li>On the <b>Media</b> tab, click a Type tile (for example <b>Solid Label</b>).</li>
+<li>Pick the cassette code in the <b>Size</b> dropdown (for example T53135E). If the printer is connected, <b>Read(R)</b> can read the cassette.</li>
+<li>For labels that allow it, set <b>Length</b> in mm or use <b>Auto(A)</b>. Auto is greyed out for fixed-size labels.</li>
+<li>Switch to the <b>Layout</b> tab and set the margins (1.5 / 1.5 / 1.0 / 1.0 mm were seen) and choose <b>Horizontal</b> or <b>Vertical</b> orientation.</li>
+<li>Click <b>OK</b>.</li>
+</ol>
+<figure id="fig-10-2"><img src="../../manual/img/dlg-media.webp" width="1456" height="819" alt="Media tab with type tiles, size, and length." loading="lazy" decoding="async"><figcaption>Figure 10.2 – Media tab with type tiles, size, and length.</figcaption></figure>
+<figure id="fig-10-3"><img src="../../manual/img/dlg-media-layout.webp" width="1456" height="819" alt="Layout tab with margins and orientation." loading="lazy" decoding="async"><figcaption>Figure 10.3 – Layout tab with margins and orientation.</figcaption></figure>
+
+<h2 id="recipe-2-add-a-title-with-the-quick-text-tool">Recipe 2: Add a title with the quick Text tool <a class="pl" href="#recipe-2-add-a-title-with-the-quick-text-tool" aria-label="Permalink to Recipe 2: Add a title with the quick Text tool">#</a></h2><span class="tags"><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Place the shop name FRESHMART at the top of the label.</p>
+<ol class="steps">
+<li>Click the <b>Text</b> (A) tool in the left Object panel or the quick tool row, or choose <b>Insert &gt; Text</b>.</li>
+<li>Click on the canvas near the top of the label.</li>
+<li>Type <code>FRESHMART</code>.</li>
+<li>Press Escape or click elsewhere to leave edit mode.</li>
+<li>Select the object and use <b>A+</b> / <b>A-</b> in the Text group of the ribbon to resize, and the <b>Bold</b> button for emphasis.</li>
+</ol>
+<figure id="fig-10-4"><img src="../../manual/img/ctx-text.webp" width="1456" height="819" alt="Right-click menu of a text object, with Attributes at the bottom." loading="lazy" decoding="async"><figcaption>Figure 10.4 – Right-click menu of a text object, with Attributes at the bottom.</figcaption></figure>
+<div class="tip"><b>Tip</b> Use A+ / A- instead of typing a number into the font size box, which is unreliable. The new object is named in Chinese by default (for example 文本1).</div>
+
+<h2 id="recipe-3-draw-a-divider-line">Recipe 3: Draw a divider line <a class="pl" href="#recipe-3-draw-a-divider-line" aria-label="Permalink to Recipe 3: Draw a divider line">#</a></h2><span class="tags"><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Separate the header from the item list.</p>
+<ol class="steps">
+<li>Choose <b>Straight line</b> in the left panel or <b>Insert &gt; Line</b>.</li>
+<li>Press and drag across the label under the title.</li>
+<li>Open <b>Attributes</b> (right-click the line) and adjust the line weight on the <b>Fill</b> tab (for example 2 pt) and the position on the <b>Location</b> tab.</li>
+</ol>
+<div class="note"><b>Note</b> Holding Shift while dragging may not keep a line straight in this editor; use the Location tab to set exact values instead.</div>
+
+<h2 id="recipe-4-insert-a-date-and-time">Recipe 4: Insert a date and time <a class="pl" href="#recipe-4-insert-a-date-and-time" aria-label="Permalink to Recipe 4: Insert a date and time">#</a></h2><span class="tags"><a href="../../manual/topics/#date-and-time" rel="tag">#date-and-time</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Print the issue date and time on the receipt.</p>
+<ol class="steps">
+<li>Choose <b>Insert &gt; Date and Time</b> or the <b>Date and Time</b> tool in the left panel.</li>
+<li>In the dialog, choose the format you want.</li>
+<li>Confirm with OK (the button may appear as 确定).</li>
+<li>The object lands at the top-left corner of the label. Drag it into position or use <b>Attributes &gt; Location</b> (Recipe <a href="../../manual/recipes/#recipe-8-move-or-position-an-object-precisely">8</a>).</li>
+</ol>
+<figure id="fig-10-5"><img src="../../manual/img/dlg-datetime.webp" width="1456" height="819" alt="The Date and Time dialog." loading="lazy" decoding="async"><figcaption>Figure 10.5 – The Date and Time dialog.</figcaption></figure>
+
+<h2 id="recipe-5-insert-and-fill-a-table">Recipe 5: Insert and fill a table <a class="pl" href="#recipe-5-insert-and-fill-a-table" aria-label="Permalink to Recipe 5: Insert and fill a table">#</a></h2><span class="tags"><a href="../../manual/topics/#table" rel="tag">#table</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> List items and prices in a grid.</p>
+<ol class="steps">
+<li>Choose <b>Insert &gt; Table</b>, the <b>Table</b> tool, or the Table icon in the quick tool row.</li>
+<li>In the new-table dialog, enter the number of rows and columns.</li>
+<li>Confirm. The table appears at the top-left corner.</li>
+<li>Double-click a cell and type the content (for example <code>Apples</code> and <code>2.49</code>).</li>
+<li>With the table selected, use the <b>Table</b> menu: Insert, Delete, Row height, Column width, Merge cells, Split cells, Table attributes.</li>
+<li>Right-click the table to open its context menu, where <b>Attributes</b> offers further settings.</li>
+</ol>
+<figure id="fig-10-6"><img src="../../manual/img/dlg-table-new.webp" width="1456" height="819" alt="The new table dialog." loading="lazy" decoding="async"><figcaption>Figure 10.6 – The new table dialog.</figcaption></figure>
+<figure id="fig-10-7"><img src="../../manual/img/ctx-table.webp" width="1456" height="819" alt="Right-click menu of a table." loading="lazy" decoding="async"><figcaption>Figure 10.7 – Right-click menu of a table.</figcaption></figure>
+<div class="note"><b>Note</b> The Table menu items are greyed out unless a table is selected.</div>
+
+<h2 id="recipe-6-add-an-ean-13-barcode">Recipe 6: Add an EAN-13 barcode <a class="pl" href="#recipe-6-add-an-ean-13-barcode" aria-label="Permalink to Recipe 6: Add an EAN-13 barcode">#</a></h2><span class="tags"><a href="../../manual/topics/#barcode" rel="tag">#barcode</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Print a scannable barcode with the number 4006381333931.</p>
+<ol class="steps">
+<li>Choose <b>Insert &gt; Bar Code</b> or the <b>Bar Code</b> tool, then click or drag on the canvas.</li>
+<li>Open the barcode <b>Attributes</b> and select the symbology <b>EAN-13</b>.</li>
+<li>With Data Type <b>Constant</b>, enter <code>4006381333931</code> in the data field.</li>
+<li>Confirm. If the data is empty or invalid, an error appears; correct it and confirm again.</li>
+<li>Place the barcode with <b>Attributes &gt; Location</b> or by dragging.</li>
+</ol>
+<figure id="fig-10-8"><img src="../../manual/img/dlg-barcode-ean13.webp" width="1456" height="819" alt="Barcode dialog with EAN-13 selected." loading="lazy" decoding="async"><figcaption>Figure 10.8 – Barcode dialog with EAN-13 selected.</figcaption></figure>
+<div class="warn"><b>Warning</b> Always test-scan a printed barcode before using it in production.</div>
+
+<h2 id="recipe-7-add-an-auto-incrementing-receipt-number-with-seq">Recipe 7: Add an auto-incrementing receipt number with SEQ <a class="pl" href="#recipe-7-add-an-auto-incrementing-receipt-number-with-seq" aria-label="Permalink to Recipe 7: Add an auto-incrementing receipt number with SEQ">#</a></h2><span class="tags"><a href="../../manual/topics/#seq" rel="tag">#seq</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Number receipts NO-001, NO-002 and so on.</p>
+<ol class="steps">
+<li>Choose <b>Insert &gt; SEQ</b>.</li>
+<li>Set <b>Prefix</b> to <code>NO-</code>, <b>Start</b> to 1, <b>Step</b> to 1 and <b>End</b> to the last number you need (for example 100).</li>
+<li>Check <b>Display Data</b> to see the first value.</li>
+<li>Confirm and place the object.</li>
+<li>Open <b>File &gt; Print preview</b>. For End=100 the page counter reads <code>1/1 (1/100)</code>. Close the preview.</li>
+</ol>
+<figure id="fig-10-9"><img src="../../manual/img/dlg-seq-filled.webp" width="1456" height="819" alt="The SEQ dialog filled with prefix, start, step and end." loading="lazy" decoding="async"><figcaption>Figure 10.9 – The SEQ dialog filled with prefix, start, step and end.</figcaption></figure>
+
+<h2 id="recipe-8-move-or-position-an-object-precisely">Recipe 8: Move or position an object precisely <a class="pl" href="#recipe-8-move-or-position-an-object-precisely" aria-label="Permalink to Recipe 8: Move or position an object precisely">#</a></h2><span class="tags"><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Put an object at exact coordinates on the label.</p>
+<ol class="steps">
+<li>Click the object. If another object lies on top, select it from the <b>Object</b> panel list instead.</li>
+<li>Right-click and choose <b>Attributes(P)</b>.</li>
+<li>Open the <b>Location</b> tab.</li>
+<li>Enter <b>Position</b> (Horizontal and Vertical, in mm) and, if needed, <b>Size</b> (Width and Height; tick <i>Keep horizontal and vertical ratio</i> to preserve proportions) and <b>Rotate</b> (0, 90, 180 or 270).</li>
+<li>Confirm.</li>
+</ol>
+<figure id="fig-10-10"><img src="../../manual/img/dlg-table-location.webp" width="1456" height="819" alt="The Location tab of an Attributes dialog." loading="lazy" decoding="async"><figcaption>Figure 10.10 – The Location tab of an Attributes dialog.</figcaption></figure>
+<div class="tip"><b>Tip</b> Dragging a selected object moves that object, even if you grab it over another one. Use this to your advantage but check the result.</div>
+
+<h2 id="recipe-9-make-25-copies-or-pages-and-use-copy-to-follow-up-page">Recipe 9: Make 25 copies or pages and use Copy To &gt; Follow-up page <a class="pl" href="#recipe-9-make-25-copies-or-pages-and-use-copy-to-follow-up-page" aria-label="Permalink to Recipe 9: Make 25 copies or pages and use Copy To > Follow-up page">#</a></h2><span class="tags"><a href="../../manual/topics/#recipes" rel="tag">#recipes</a><a href="../../manual/topics/#multi-page" rel="tag">#multi-page</a></span>
+<p class="goal"><b>Goal:</b> Create 25 pages that share the same shop header.</p>
+<ol class="steps">
+<li>Complete page 1 and open the <b>Preview</b> (Pages) tab.</li>
+<li>Click <b>Copy</b> 24 times to reach 25 pages, or raise <b>Repeat*N</b> if you only need identical copies of one page.</li>
+<li>To add a new shared object (for example a logo) later: place it on page 1, select it, then choose <b>Edit &gt; Copy To &gt; Follow-up page</b> (or right-click &gt; Copy To).</li>
+<li>Click each later page and remove any outdated duplicate (see the warning in Chapter <a href="../../manual/multiple-pages-and-batches/">7</a>).</li>
+<li>Check the page count in Print preview.</li>
+</ol>
+<div class="warn"><b>Warning</b> After switching pages, click empty canvas first and confirm exactly one object is selected before pressing Delete.</div>
+
+<h2 id="recipe-10-preview-before-printing">Recipe 10: Preview before printing <a class="pl" href="#recipe-10-preview-before-printing" aria-label="Permalink to Recipe 10: Preview before printing">#</a></h2><span class="tags"><a href="../../manual/topics/#recipes" rel="tag">#recipes</a></span>
+<p class="goal"><b>Goal:</b> Check every page without wasting labels.</p>
+<ol class="steps">
+<li>Choose <b>File &gt; Print preview(P)...</b>.</li>
+<li>Check page 1, then use <b>Next page</b> or <b>The last page</b> to step through.</li>
+<li>Use zoom - / + to inspect small text and barcodes.</li>
+<li>Note the page counter at the bottom left.</li>
+<li>Click <b>Close</b>. Do not click Print unless you want to print.</li>
+</ol>
+
+
+</article><h2 id="related-topics">Related topics</h2><p class="chips"><a href="../../manual/topics/#media" rel="tag">#media</a><a href="../../manual/topics/#recipes" rel="tag">#recipes</a><a href="../../manual/topics/#date-and-time" rel="tag">#date-and-time</a><a href="../../manual/topics/#table" rel="tag">#table</a><a href="../../manual/topics/#barcode" rel="tag">#barcode</a><a href="../../manual/topics/#seq" rel="tag">#seq</a><a href="../../manual/topics/#multi-page" rel="tag">#multi-page</a></p><div class="pn"><a href="../../manual/saving-and-importing/" rel="prev">← Chapter 9: Saving, Opening and Importing</a><a href="../../manual/shortcuts-and-quirks/" rel="next">Chapter 11: Tips, Shortcuts and Known Quirks →</a></div><nav class="toc" aria-label="On this page"><details><summary>Contents of the manual</summary><ol><li><a href="../../manual/">About this manual</a></li><li><a href="../../manual/getting-started/">Chapter 1: Getting Started</a></li><li><a href="../../manual/interface-tour/">Chapter 2: The Interface Tour</a></li><li><a href="../../manual/media-and-page-setup/">Chapter 3: Media and Page Setup</a></li><li><a href="../../manual/objects/">Chapter 4: Objects: Everything You Can Insert</a></li><li><a href="../../manual/formatting-and-positioning/">Chapter 5: Formatting, Alignment and Positioning</a></li><li><a href="../../manual/variables-and-data/">Chapter 6: Variables and Data</a></li><li><a href="../../manual/multiple-pages-and-batches/">Chapter 7: Multiple Pages and Batches</a></li><li><a href="../../manual/print-preview-and-printing/">Chapter 8: Print Preview and Printing</a></li><li><a href="../../manual/saving-and-importing/">Chapter 9: Saving, Opening and Importing</a></li><li><a href="../../manual/recipes/">Chapter 10: Recipes</a></li><li><a href="../../manual/shortcuts-and-quirks/">Chapter 11: Tips, Shortcuts and Known Quirks</a></li><li><a href="../../manual/troubleshooting/">Chapter 12: Troubleshooting</a></li><li><a href="../../manual/glossary/">Appendix A: Glossary</a></li><li><a href="../../manual/menu-reference/">Appendix B: Complete Menu Reference</a></li><li><a href="../../manual/sources/">Appendix C: Sources and Further Reading</a></li><li><a href="../../manual/index-of-terms/">Appendix D: Index</a></li><li><a href="../../manual/topics/">Browse by topic</a></li></ol></details></nav></main><footer><div><nav aria-label="Footer"><a href="../../">Home</a> · <a href="../../manual/">Manual</a> · <a href="../../manual/topics/">Topics</a> · <a href="../../downloads/Supvan-Editor-User-Manual.pdf">PDF (79 pages)</a> · <a href="../../downloads/supvan-editor.skill">Claude skill</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">Sitemap</a></nav><p>Unofficial community guide, not affiliated with or endorsed by the manufacturer. SUPVAN and T50 Pro are names of their respective owners. All sample data is fictional. Last updated <time datetime="2026-12-08">8 December 2026</time>.</p></div></footer></body></html>

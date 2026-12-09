@@ -1,0 +1,38 @@
+# Supvan Editor User Manual (unofficial)
+
+> Free, unofficial, screenshot-based manual for SupvanEditor(E), the Windows label designer for the SUPVAN T50 Pro printer. Covers the interface, media setup, 14 object types (text, barcodes/QR, tables, images, dates, SEQ numbering, shapes, Excel import), variables, multi-page batches, print preview, recipes and troubleshooting. Not affiliated with the manufacturer.
+
+Key facts: file type .sef; Excel import creates one page per row; barcode types CODE39, CODE93, CODE128, Codabar, ITF, UPC-A, UPC-E, EAN-8, EAN-13, QR CODE, Data Matrix, PDF417; TXT import was rejected in testing; the print dialog was never exercised.
+
+## Manual
+
+- [About this manual](https://karmitp98.github.io/supvan-editor-manual/manual/): Unofficial illustrated user manual for SupvanEditor(E), the Windows label designer for the SUPVAN T50 Pro printer: what it covers, how it was made and how to read it.
+- [Chapter 1: Getting Started](https://karmitp98.github.io/supvan-editor-manual/manual/getting-started/): Getting started with Supvan Editor: what SupvanEditor(E) does, system requirements, installation, first launch and a five-minute quick start for your first label.
+- [Chapter 2: The Interface Tour](https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/): Tour of the Supvan Editor interface: menu bar, ribbon, quick tool row, Object panel, Favorites / Preview / Object / Variable panels, right-click menus and status bar.
+- [Chapter 3: Media and Page Setup](https://karmitp98.github.io/supvan-editor-manual/manual/media-and-page-setup/): Set up media and page size in Supvan Editor: the New dialog, Media tab, Layout tab, margins, orientation and label stock such as 50 x 80 mm T53135E.
+- [Chapter 4: Objects: Everything You Can Insert](https://karmitp98.github.io/supvan-editor-manual/manual/objects/): Every object you can insert in Supvan Editor: text, arrange text, bar codes and QR, frames, tables, images, symbols, date and time, SEQ numbering, shapes, Excel and AI image.
+- [Chapter 5: Formatting, Alignment and Positioning](https://karmitp98.github.io/supvan-editor-manual/manual/formatting-and-positioning/): Format and position objects in Supvan Editor: fonts, alignment, order, grouping, rotation, exact positioning with Attributes, zoom and grid.
+- [Chapter 6: Variables and Data](https://karmitp98.github.io/supvan-editor-manual/manual/variables-and-data/): Variable data in Supvan Editor: Data Type options (Constant, SEQ, Excel Import, Script, Object and Named variable), Excel import steps and the Variable panel.
+- [Chapter 7: Multiple Pages and Batches](https://karmitp98.github.io/supvan-editor-manual/manual/multiple-pages-and-batches/): Multi-page labels and batches in Supvan Editor: the Pages panel, Copy To follow-up page, batches from Excel rows and numbered batches with SEQ.
+- [Chapter 8: Print Preview and Printing](https://karmitp98.github.io/supvan-editor-manual/manual/print-preview-and-printing/): Print preview and printing in Supvan Editor: how to check page counts and layout safely before printing, and what is not covered.
+- [Chapter 9: Saving, Opening and Importing](https://karmitp98.github.io/supvan-editor-manual/manual/saving-and-importing/): Save, open and import in Supvan Editor: the File menu, the .sef file format, Import Excel / Word / TXT / PDF behaviour and export limits.
+- [Chapter 10: Recipes](https://karmitp98.github.io/supvan-editor-manual/manual/recipes/): Ten step-by-step Supvan Editor recipes: media setup, titles, dividers, dates, tables, EAN-13 barcodes, SEQ receipt numbers, exact positioning, 25-page copies and preview.
+- [Chapter 11: Tips, Shortcuts and Known Quirks](https://karmitp98.github.io/supvan-editor-manual/manual/shortcuts-and-quirks/): Supvan Editor keyboard shortcuts, working tips and known quirks such as slow redraws, partly Chinese dialogs and select-all after page switch.
+- [Chapter 12: Troubleshooting](https://karmitp98.github.io/supvan-editor-manual/manual/troubleshooting/): Troubleshooting Supvan Editor: barcode will not scan, Excel data missing, dialogs in Chinese, objects misplaced and other common problems with fixes.
+- [Appendix A: Glossary](https://karmitp98.github.io/supvan-editor-manual/manual/glossary/): Glossary of Supvan Editor terms: Attributes, Bar Code, Canvas, Cassette, Constant, Copy To, Data Type, SEQ and more.
+- [Appendix B: Complete Menu Reference](https://karmitp98.github.io/supvan-editor-manual/manual/menu-reference/): Complete menu reference for Supvan Editor: File, Edit, Views, Insert, Layout, Table and Help menu entries and what each does.
+- [Appendix C: Sources and Further Reading](https://karmitp98.github.io/supvan-editor-manual/manual/sources/): Sources and further reading for Supvan Editor: official download page, related Supvan editor manuals and third-party references.
+- [Appendix D: Index](https://karmitp98.github.io/supvan-editor-manual/manual/index-of-terms/): Index of Supvan Editor topics with chapter links: Attributes, Barcode, Copy To, Data Type, Excel Import, SEQ and more.
+- [Browse by topic](https://karmitp98.github.io/supvan-editor-manual/manual/topics/): Browse the Supvan Editor manual by topic hashtag: #barcode, #excel, #seq, #table, #image, #print-preview, #shortcuts and more, each linking to the matching sections.
+
+## Downloads
+
+- [PDF manual, 79 pages](https://karmitp98.github.io/supvan-editor-manual/downloads/Supvan-Editor-User-Manual.pdf): full manual with screenshots
+- [Claude skill](https://karmitp98.github.io/supvan-editor-manual/downloads/supvan-editor.skill): lets an AI agent with computer use operate SupvanEditor(E)
+- [Skill instructions](https://karmitp98.github.io/supvan-editor-manual/skill/SKILL.md)
+- [Control map and quirks](https://karmitp98.github.io/supvan-editor-manual/skill/references/control-map-and-quirks.md)
+
+## Optional
+
+- [Complete manual as one text file](https://karmitp98.github.io/supvan-editor-manual/llms-full.txt)
+- [Source repository](https://github.com/KarmitP98/supvan-editor-manual)

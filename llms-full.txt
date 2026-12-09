@@ -1,0 +1,1502 @@
+# Supvan Editor User Manual (unofficial)
+
+> Unofficial illustrated user manual for SupvanEditor(E), the Windows label designer for the SUPVAN T50 Pro printer: what it covers, how it was made and how to read it.
+
+Source: https://karmitp98.github.io/supvan-editor-manual/ · Edition 1.0 · 2026-12-08. Unofficial community guide.
+
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/ -->
+# About this manual
+
+## Document Information 
+
+Title | Supvan Editor User Manual – Designing and Managing Labels for the SUPVAN T50 Pro
+
+Edition | 1.0 (December 2026)
+
+Software covered | SupvanEditor(E) for Windows, English interface, printer model shown as T50 Pro
+
+Status | Unofficial community guide. Not produced, endorsed or reviewed by the manufacturer. SUPVAN and T50 Pro are names of their respective owners.
+
+Sample data | All label content shown (the "FRESHMART" grocery receipt, address, dates, barcode numbers) is invented for illustration.
+
+How it was made | Every screenshot was captured from a live copy of the software while building the sample label in this manual. Items that could not be exercised are labelled not verified.
+
+Safety noteThe authors deliberately did not send any job to a printer while preparing this guide. Statements about physical printing (cutting, density, media loading) come from general knowledge of the product line and manufacturer documentation and are flagged accordingly.
+
+### Revision history 
+
+Edition | Date | Changes
+
+1.0 | 2026-12-08 | First release: interface tour, all insertable objects, variables, multi-page labels, print preview, recipes, troubleshooting, glossary.
+
+## Preface 
+
+Label printers are only as useful as the labels you can design for them. The SUPVAN T50 Pro is a compact thermal label printer, and SupvanEditor(E) is the Windows program you use to lay out text, tables, barcodes, pictures and numbering before the label ever reaches the printer.
+
+The software is capable, but its menus are dense, some dialogs are only partly translated, and public documentation for it is thin. This manual fills that gap. It was written by working through every menu, toolbar group, panel and insert-tool of the program, building one realistic sample label – a small grocery-store receipt – and recording exactly what each control does.
+
+### Who this manual is for 
+
+- New users who have just unpacked a T50 Pro and want a first label quickly (start with Chapter 1 and the Quick Start).
+
+- Office and warehouse staff who need numbered, dated or barcoded labels in batches (Chapters 4, 6 and 7).
+
+- Administrators who write procedures for others (use the Recipes in Chapter 10 and the reference appendices).
+
+### How this manual is organised 
+
+Part | What you will find
+
+Chapter 1 | What the software is, starting it, and a five-minute Quick Start.
+
+Chapter 2 | A guided tour of the window: menus, ribbon, quick tools, panels, status bar.
+
+Chapter 3 | Choosing label media, size, margins and orientation.
+
+Chapter 4 | Every object you can insert and what its dialog offers.
+
+Chapter 5 | Formatting, aligning, stacking, grouping, locking and positioning objects.
+
+Chapters 6–9 | Variables, multi-page labels, print preview and file handling.
+
+Chapters 10–12 | Ten step-by-step recipes, shortcuts and quirks, troubleshooting.
+
+Appendices | Glossary, complete menu reference, sources, index.
+
+### Conventions used 
+
+Style | Meaning
+
+Bold | The exact name of a button, menu item or field as shown on screen.
+
+File > Print preview | Choose the File menu, then the Print preview item.
+
+Ctrl+S | Press the keys together.
+
+FRESHMART | Text you type.
+
+not verified | Described from related documentation but not exercised by the authors.
+
+NoteBlue boxes give background information.
+
+TipGreen boxes give shortcuts and good practice.
+
+WarningOrange boxes flag actions that can lose work or waste labels.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/getting-started/ -->
+# Chapter 1: Getting Started
+
+## 1.1 What SupvanEditor(E) does 
+
+SupvanEditor(E) is a WYSIWYG (what-you-see-is-what-you-get) label designer. You pick a label medium, place objects on the page, optionally bind them to changing data (numbers, dates, spreadsheet columns), preview the result and send it to the printer. Label files are stored with the extension .sef.
+
+Capability | Where it lives
+
+Text, arranged text, symbols | Object panel, Insert menu
+
+Barcodes and QR codes | Bar Code tool (12 symbologies listed)
+
+Tables with merge/split cells | Table tool and Table menu
+
+Images and a built-in symbol library | Image, Symbol, Identification
+
+Date/time and auto-numbering | Date and Time, SEQ
+
+Data from spreadsheets | Excel tool, File > Import
+
+Multi-page labels and copies | Preview (page list) panel, Layout menu
+
+Ready-made layouts | Industry Templates
+
+## 1.2 System requirements and installation 
+
+- A Windows PC. The program is distributed as a downloadable installer package for the T50M Pro (editor plus printer driver) from the manufacturer's download page (see Appendix C).
+
+- Install the driver package first, then the editor. A USB or Bluetooth connection to the printer is needed only when printing; you can design labels without one.
+
+- After installation, start SupvanEditor(E) from the Start menu. The status bar at the bottom shows Current printer model: T50 Pro when the right device profile is active.
+
+NoteExact installer steps, Bluetooth pairing and driver prompts were not exercised for this edition and are not verified. Follow the instructions that come with the installer.
+
+## 1.3 The first launch 
+
+The program opens with an empty document (Document1) showing a white label page with the placeholder Double-click input. The page outline, rulers in millimetres and a width marker (for example 50 mm) are always visible.
+
+## 1.4 Quick Start: your first label in five minutes 
+
+- Check the media. Open File > Setting(M)… and make sure the Solid Label type and the size code that matches your cassette are selected (Chapter 3).
+
+- Click the A button on the quick tool row, click near the top of the page and type a title.
+
+- Press Esc to leave text editing, then use Straight line in the Object panel to drag a divider across the label.
+
+- Click Table in the Object panel and click the page; set rows and columns in the dialog and press OK.
+
+- Click Bar Code, type the data, pick a symbology and press OK.
+
+- Choose File > Print preview(P)… to see the label as it will print. Use Close to return. Print only when you are happy with the preview.
+
+- Save with Ctrl+S.
+
+TipWork through Chapter 10, Recipe 1–7, to rebuild the sample receipt used throughout this manual.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/interface-tour/ -->
+# Chapter 2: The Interface Tour
+
+The window has six regions. The next figure shows the sample receipt in the main window.
+
+[Figure] Figure 2.1 – The main window with the FRESHMART sample label.
+
+# | Region | Purpose
+
+1 | Menu bar | File, Edit, Views, Insert, Layout, Table, Help.
+
+2 | Ribbon | Print and file icons, Media, Text formatting, Layout, Align, Table groups.
+
+3 | Quick tool row | Selection arrow, Text, Line, Shape, Table, cut/copy/paste, undo/redo, delete and more.
+
+4 | Object panel (left) | Fifteen insert tools.
+
+5 | Canvas (centre) | The label page with millimetre rulers and a floating align bar at the right edge.
+
+6 | Right-hand panel | Four tabs: Favorites, Preview (pages), Object, Variable.
+
+7 | Status bar | Printer model, zoom out/in and zoom percentage.
+
+## 2.1 The menu bar 
+
+### File 
+
+[Figure] Figure 2.2 – The File menu.
+
+Item | What it does
+
+New (Ctrl+N) | Starts a new label document. You are asked whether to save a changed document first.
+
+Open (Ctrl+O) | Opens an existing .sef label file.
+
+Import | Submenu: Import Excel, Import Word, Import TXT, Import PDF.
+
+Save / Save as | Saves the document or saves a copy under a new name.
+
+Setting(M)… | Opens the Media option dialog (label type, size, margins, orientation).
+
+Print preview(P)… | Opens a separate preview window. Safe – nothing is printed.
+
+Print(P)… | Prints. Use only when ready.
+
+Recent files | List of recently opened labels.
+
+Exit | Closes the program.
+
+[Figure] Figure 2.3 – File > Import submenu.
+
+### Edit 
+
+[Figure] Figure 2.4 – The Edit menu.
+
+Item | What it does
+
+Undo / Redo | Ctrl+Z undoes. The menu lists Ctrl+Y for Redo; Ctrl+R was also observed to work.
+
+All | Selects every object on the page (Ctrl+A).
+
+Copy / Cut / Paste | Standard clipboard operations.
+
+Copy To | Copies the selected object to Other Page or to all Follow-up pages.
+
+Delete | Removes the selected object.
+
+Find / Replace | Ctrl+F and Ctrl+H search and replace label text.
+
+Invert colors | Inverts black/white of the selection.
+
+### Views 
+
+[Figure] Figure 2.5 – The Views menu.
+
+Item | What it does
+
+Toolbar | Shows or hides ribbon groups: Media, Text, Layout, Table, DIY.
+
+Label size | Toggles the label-size indicator (check mark).
+
+Zoom | Sets the canvas zoom (for example 100%, 200%, 400%).
+
+Management | Rename, Add to favorites, Lock, Unlock for the selected object.
+
+[Figure] Figure 2.6 – Views > Toolbar: each ribbon group can be switched on or off.
+
+### Insert 
+
+[Figure] Figure 2.7 – The Insert menu.
+
+Text, Arrange Text, Bar Code, Decorative Frame, Table; then Line, Shape, Picture; then Symbol, Date and Time, SEQ. Each entry begins the same flow as the matching tool in the Object panel.
+
+### Layout 
+
+[Figure] Figure 2.8 – The Layout menu.
+
+New page / Delete page, Align, Order, Apply, Rotate and Group – detailed in Chapters 5 and 7.
+
+### Table and Help 
+
+[Figure] Figure 2.9 – The Table menu (items are active only while a table is selected).
+
+The Table menu offers Insert, Delete, Row height, Column width, Merger cells, Split cells and Table attributes.
+
+[Figure] Figure 2.10 – The Help menu.
+
+Version update checks for a newer editor, About shows version information and Language switches the interface language.
+
+## 2.2 The ribbon 
+
+Group | Controls
+
+Print / file icons | Large printer icon (starts printing – avoid casual clicks) and small file icons for new/open/save/preview.
+
+Media | Shows the current media type (for example Solid Label), size code (for example T53135E) and length (Auto or a value). Opens the Media option dialog.
+
+Text | Font name, size, B I U, font colour, A+/A− (grow/shrink), character spacing, line spacing, left/centre/right/justify, superscript/subscript, character scale %.
+
+Layout | Large Layout button for rotate and arrangement actions.
+
+Align | Eight alignment icons and an Align drop-down to align objects to each other or to the label.
+
+Table | Large Table button plus row/column/merge icons.
+
+TipIf the toolbar looks crowded or a group is missing, check Views > Toolbar.
+
+## 2.3 The quick tool row 
+
+Below the ribbon, a thin row holds the selection arrow, the A text tool (with drop-down), line and shape tools, a table tool, cut/copy/paste, undo/redo, delete, and further icons for text options and grid. The A tool is the fastest way to place text: click A, click the spot on the page where the text should start and type.
+
+## 2.4 The Object panel 
+
+The panel on the left lists the insert tools. Click a tool, then click the page. Tools that need information open a dialog first.
+
+Tool | Result | Chapter
+
+Text | A text box. | 4.1
+
+Arrange Text | Text laid out along a path/arrangement. | 4.2
+
+Decorative Frame | A border from a style gallery. | 4.4
+
+Bar Code | A barcode or 2D code. | 4.3
+
+SEQ | An auto-incrementing number. | 4.9
+
+Date and Time | A formatted date/time. | 4.8
+
+Image | A picture file. | 4.6
+
+Table | A grid of cells. | 4.5
+
+Identification | Safety / ID symbol library. | 4.7
+
+Symbol | Punctuation, unit, maths, number, special characters. | 4.7
+
+Straight line | Drag to draw a line. | 4.10
+
+Curve | A freeform curve. | 4.10
+
+Excel | Bind data from a spreadsheet. | 4.11
+
+AI Image Recognition | Choose an image for recognition. | 4.12
+
+Industry Templates | Ready-made layouts. | 4.13
+
+## 2.5 The right-hand panels 
+
+Four vertical tabs sit at the right edge: Favorites, Preview, Object and Variable.
+
+[Figure] Figure 2.11 – Preview tab: page thumbnails, "Repeat*1" and New / Copy / Delete.
+
+[Figure] Figure 2.12 – Object tab: objects on the page with Top / Bottom / Delete.
+
+[Figure] Figure 2.13 – Variable tab: Named, Object and Script variables.
+
+Tab | Use
+
+Favorites | A shelf of saved objects. Add to favorites saves the selection; Rename and Delete manage entries.
+
+Preview | The page list. Click a thumbnail to jump to that page. Repeat*N is the number of copies of that page. New, Copy, Delete manage pages.
+
+Object | Every object on the current page as a preview tile – useful to select objects hidden behind others. Top and Bottom change stacking; Delete removes.
+
+Variable | Tree of Named Variable, Object Variable and Script Variable entries available to bind object data (Chapter 6).
+
+[Figure] Figure 2.14 – Favorites tab, empty: the Add to favorites header with Rename and Delete below the list.
+
+Right-click an object and choose Add to favorites(F) to store it for reuse; the Favorites tab starts empty.
+
+## 2.6 Right-click menus 
+
+Right-clicking an object shows its context menu.
+
+[Figure] Figure 2.15 – Context menu of a text object.
+
+Item | Meaning
+
+Cut / Copy / Paste / Delete | Clipboard and removal.
+
+Copy To | Copy to other or follow-up pages.
+
+Empty cell | Clears a table cell (greyed for non-table objects).
+
+Add to favorites | Stores the object in the Favorites tab.
+
+Apply | Apply the object's attributes to other pages.
+
+Bind Variable | Connect the object's data to a variable.
+
+Lock / Unlock | Prevents or allows accidental moves.
+
+Adaptive | Fits the object to its content.
+
+Group / Order | Grouping and stacking order.
+
+Attributes(P) | Opens the object's properties dialog.
+
+## 2.7 The status bar 
+
+The status bar shows Current printer model: T50 Pro and, at the right, the zoom controls (−, +, 100%).
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/media-and-page-setup/ -->
+# Chapter 3: Media and Page Setup
+
+The medium (label stock) decides how big the page is. Choose it before designing. Open it with File > Setting(M)… or the Media button.
+
+File > New also asks for the stock first. The New dialog shows the cassette types and sizes; pick one (the sample labels in this manual use a 50 mm × 80 mm solid label) and press OK.
+
+[Figure] Figure 3.1 – The New dialog: category list (All, Cable, Jewelry, Solid, Decor, Circular, Transparent, Index, Round, DIY), spec filter, printer name and size tiles such as 50mm*80mm T53135E.
+
+## 3.1 The Media tab 
+
+[Figure] Figure 3.2 – Media option, Media tab.
+
+Field | Meaning
+
+Type(U) | Scrollable gallery of tiles: Cable Label, Jewelry Label, Solid Label, Decor Label and further types below.
+
+Size(I) | Drop-down of size codes for the chosen type (for example T53135E).
+
+Read(R) | Reads the installed cassette from a connected printer. Needs a printer; not verified.
+
+Length(L) / Auto(A) | Label length in mm; greyed for fixed-length stock.
+
+## 3.2 The Layout tab 
+
+[Figure] Figure 3.3 – Media option, Layout tab.
+
+Page margins (Left 1.50, Right 1.50, Up 1.0, Down 1.0 mm in the sample) keep objects inside the printable area – the dashed rectangle on the canvas. Orientation chooses Horizontal or Vertical.
+
+WarningChanging media after designing may rescale or clip objects. Pick the medium first.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/objects/ -->
+# Chapter 4: Objects: Everything You Can Insert
+
+Every object is created with a tool from the Object panel (or the Insert menu), then refined through its Attributes dialog (right-click > Attributes(P)). Objects that come from a dialog (Date and Time, Table, Bar Code) land at the page's top-left corner by default; drag them, or set Attributes > Location.
+
+## 4.1 Text 
+
+Use the Text tool or the quick-row A. Click the page and type; Esc ends editing. To change a text object's properties, open its Attributes dialog.
+
+[Figure] Figure 4.1 – Text attributes, Data Source tab (Name, Data Type, Display Data).
+
+[Figure] Figure 4.2 – Text attributes, Text tab: horizontal and vertical alignment, character and line spacing, text direction. (Some labels appear in Chinese in this version.)
+
+Setting | Meaning
+
+Name | Object name shown in the Variable list.
+
+Data Type | Constant (typed text) or a variable source – Chapter 6.
+
+Display Data | The text content.
+
+Horizontal / Vertical | Left, centre, right and top, middle, bottom alignment.
+
+Character / line spacing | Extra spacing in points.
+
+Text direction | Horizontal or vertical writing.
+
+TipResize text with A+/A− in the Text group rather than typing into the size box.
+
+## 4.2 Arrange Text 
+
+Arrange Text sets a short text along a path – a wave, a box or a circle – for badges, stamps and round seals. Click the tool, then click the page; the Arrange Text dialog opens.
+
+[Figure] Figure 4.3 – Arrange Text dialog: live Preview at left; Type icons, Text, Start/End and Display baseline at right.
+
+Field | Meaning
+
+Type | Six layout icons. Verified: the first two lay the text along a wave, the fourth wraps it around the four sides of a box, and the last one sets it round a circle. The remaining icons were not captured.
+
+Text | The words to arrange (the default is ABCD1234). The Preview updates as you type.
+
+Start / End | Start and end angle in degrees. They are only active for the circle layout (0 – 360).
+
+Display baseline | Shows the red guide path in the editor. The guide does not appear in Print preview.
+
+[Figure] Figure 4.4 – Wave layout (second Type icon).
+
+[Figure] Figure 4.5 – Box layout (fourth Type icon): the text runs round all four sides.
+
+[Figure] Figure 4.6 – Circle layout with the text FRESH FOODS, Start 0 and End 360.
+
+Press OK and the arranged text is placed on the page and can be moved and resized like any object. It is one object, so selecting it and pressing Delete removes the whole ring.
+
+[Figure] Figure 4.7 – The finished ring on a 50 × 80 mm label.
+
+## 4.3 Bar Code 
+
+Click Bar Code, then the page. The Barcode dialog has two tabs, Data Source and Setting.
+
+[Figure] Figure 4.8 – Barcode dialog with EAN-13 chosen: data 4006381333931 and live preview.
+
+Field | Meaning
+
+Name | Object name.
+
+Data Type | Constant, Script Variable, Excel Import, SEQ, Object Variable or Named Variable.
+
+Display Data | The value to encode. It cannot be empty – an error appears if you press OK with no data.
+
+Symbology list | CODE39, CODE93, CODE128, Codabar, ITF, UPC-A, UPC-E, EAN-8, EAN-13, QR CODE, Data Matrix, PDF417.
+
+SEQ spinner | Sequence index used for preview.
+
+NoteEAN-13 needs 12 or 13 digits; the editor shows the number beneath the bars. Choose CODE128 for general alphanumeric data, QR CODE for URLs and long text.
+
+## 4.4 Decorative Frame 
+
+[Figure] Figure 4.9 – Decorative Frame gallery with a Type drop-down (Simple) and style tiles.
+
+Pick a Type, choose a style tile (rounded, plain, double border and more by scrolling) and press OK. The frame becomes an object that can be resized and re-lined in Attributes (Fill tab for line weight).
+
+## 4.5 Table 
+
+[Figure] Figure 4.10 – Table dialog: rows, columns, border width and size.
+
+Field | Meaning
+
+Rows / Columns | Number of cells (default 3 × 2).
+
+Keep the table size unchanged… | When ticked, changing rows/columns redistributes within the same overall size.
+
+Border width | Line thickness (default 2).
+
+Print | Whether the borders print.
+
+Width / Height | Overall size in mm (defaults 46 × 77).
+
+To fill a cell, double-click it and type; press Esc to finish. Right-click a table for the context menu below; the Table menu has merge, split and size commands.
+
+[Figure] Figure 4.11 – Right-click menu on a table.
+
+[Figure] Figure 4.12 – Table attributes, Location tab: Position (horizontal / vertical mm), Size, ratio lock, Rotate.
+
+TipNew tables land at the top. Open Attributes > Location and set Vertical to move it down precisely (the sample receipt uses 32 mm).
+
+## 4.6 Image (Picture) 
+
+Image or Insert > Picture opens a standard file-open dialog filtered to picture files (JPG, JPEG, PNG, BMP and more). Type or browse to the file and press Open; the picture is placed at the top-left of the page at its natural proportions (a 300 px square icon arrived as 37.5 × 37.5 mm). Images are printed in black and white, so use high-contrast artwork.
+
+[Figure] Figure 4.13 – Right-click menu on a picture: Cut, Copy, Copy To, Paste, Delete, Add to favorites, Apply, Lock, Unlock, Adaptive, Group, Order and Attributes.
+
+Choose Attributes to size and place the picture exactly. The Image dialog has only a Location page:
+
+[Figure] Figure 4.14 – Image attributes: Position, Size and Rotate (0°, 90°, 180°, 270°).
+
+TipType the new Width and Height, press Tab after each field, then OK. After OK the screen may go blank for a few seconds while it redraws – wait before clicking.
+
+## 4.7 Symbol and Identification 
+
+[Figure] Figure 4.15 – Symbol dialog: tabs Punctuation, Unit, Mathematics, Number, Pinyin, Special.
+
+Symbol inserts special characters; press Insert(I) to add and Finish when done.
+
+[Figure] Figure 4.16 – Identification (Insert Symbol) library: categories at left, thousands of safety and sign graphics at right.
+
+Identifi… opens a large graphics library with categories such as safety signs, packaging, postal equipment, road traffic, electrical and certification marks. Select one or more tiles and press Insert to Canvas. The Fill option fills outlines solid.
+
+## 4.8 Date and Time 
+
+[Figure] Figure 4.17 – Date and Time dialog with live preview.
+
+Field | Meaning
+
+Real Time | When ticked, the label prints the current clock value at print time.
+
+Date | Format (for example yyyy-MM-dd) and a fixed date.
+
+Time | Format (for example HH:mm:ss) and a fixed time.
+
+Time Offset | Unit and value to shift the date forward or back (for expiry dates).
+
+Preview | Shows the result.
+
+NoteWithout Real Time ticked the date is fixed to the moment you chose it.
+
+## 4.9 SEQ (auto-numbering) 
+
+[Figure] Figure 4.18 – SEQ dialog: Style 0–999, Step 1, Start 1, End 100, Prefix RCPT-.
+
+Field | Meaning
+
+Style | Number format (the sample shows 0 – 999).
+
+Step | Increment between labels.
+
+Start / End | First and last number; the number of labels follows from the range.
+
+Prefix / Suffix | Fixed text before/after the number.
+
+Multiline text | Optional text template.
+
+With End set to 100, Print preview shows a page counter of 1/1 (1/100), confirming that one hundred numbered labels will be produced.
+
+## 4.10 Straight line, Curve, Shape 
+
+Straight line: click the tool then drag from start to end on the page. Curve: click the tool and drag on the page; a single drag produced a plain line in testing, so use Straight line for straight rules. Shape (the quick tool row, or Insert > Shape) has a drop-down arrow with six outlines: Rectangle, Rounded rectangle, Ellipse, Triangle, Round and Arrow. Pick one, then drag on the page to draw it. Line weight lives in the Fill tab of Attributes.
+
+[Figure] Figure 4.19 – The Shape drop-down beside the quick tool row.
+
+[Figure] Figure 4.20 – A line from the Curve tool and an ellipse from the Shape tool at the foot of the label.
+
+## 4.11 Excel 
+
+The Excel tool turns the rows of a spreadsheet into labels. Click Excel, pick the workbook in the file dialog and press Open; the Import dialog follows.
+
+[Figure] Figure 4.21 – Import dialog, step 1: sheet tabs (Sheet1, rich test, Sheet3), the first-line-is-title option, a preview grid and the column checklist at right.
+
+- Choose the sheet tab you want. The grid shows its cells.
+
+- Tick The first line is used as the title if row 1 holds column names. The names then appear in the column list at the right, where each column has a checkbox; untick the columns you do not need.
+
+- Press Next to choose the rows.
+
+[Figure] Figure 4.22 – Import dialog, step 2: Range – All, or a list such as 1,3,5-12.
+
+- Keep All, or choose Range and type row numbers such as 1,3,5-12. Previous goes back a step.
+
+- Press OK.
+
+The editor creates a text object that shows every ticked column as Column name:value on its own line, and it makes one page for each imported row. The sample workbook (a 10-row list) produced 9 pages with the first line as title, and Print preview shows 1/9.
+
+[Figure] Figure 4.23 – The imported text object, Lorem:at / 111:4995.
+
+[Figure] Figure 4.24 – The Preview panel now lists one page per row.
+
+[Figure] Figure 4.25 – The Variable panel lists the imported text under Object Variable.
+
+NoteExcel imports create the text object and the pages in one step. To place each column into separate objects (a barcode, a heading) set those objects' Data Type to Excel Import as described in Chapter 6. The canvas can lag a few seconds behind when you click a page thumbnail – wait, and check each page in Print preview before printing.
+
+WarningImporting Excel adds pages to the open document. Use a new document for a data-driven run so existing pages are not mixed with the imported ones.
+
+## 4.12 AI Image Recognition 
+
+AI Image Recognition brings a picture in through an editor first. Click the tool and choose an image file (the file filter is shown in Chinese but accepts JPG, PNG and BMP). The Image Editor – Crop / Rotate dialog opens:
+
+[Figure] Figure 4.26 – Image Editor – Crop / Rotate: 90° Left, 90° Right, Reset, Reselect area, Fine angle, OK and Cancel.
+
+Control | Meaning
+
+90° Left / 90° Right | Turns the picture.
+
+Reset | Undoes the rotation and crop.
+
+Reselect area | Starts a new crop rectangle. Drag the corner handles to crop.
+
+Fine angle | Rotates by a small angle in degrees.
+
+OK / Cancel | Insert the result or discard it.
+
+After OK the cropped picture is placed on the page as a normal image object; resize and place it with Attributes > Location.
+
+[Figure] Figure 4.27 – The cropped picture inserted over the ring.
+
+NoteThe picture appeared turned in the editor preview; check it and use 90° Left / Right before pressing OK. Press Ctrl+Z to remove a bad insert.
+
+## 4.13 Industry Templates 
+
+[Figure] Figure 4.28 – Industry Templates: categories and spec filter; here "No industry templates for the current model".
+
+Double-click a template to insert it. Only the content is replaced; the current label tape stays. For the T50 Pro and this media the list was empty.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/formatting-and-positioning/ -->
+# Chapter 5: Formatting, Alignment and Positioning
+
+## 5.1 Text formatting 
+
+Select a text object and use the Text group: font, size, bold, italic, underline, colour, A+/A−, spacing and alignment. Character scale (100%) widens or narrows glyphs.
+
+## 5.2 Selecting objects 
+
+- Click an object to select it; Shift-click adds more.
+- Ctrl+A selects everything on the page.
+- If objects overlap, select them from the Object tab.
+- Drag a selected object to move it. Dragging moves the selected object even if you grab it over another one.
+
+WarningPress Delete only after confirming exactly what is selected. A page switch can leave all objects selected; Ctrl+Z restores a mistaken deletion.
+
+## 5.3 Align, Order, Group, Rotate 
+
+Command | Where | Effect
+
+Align | Layout > Align, ribbon Align, floating bar | Align tops, centres, bottoms, lefts, rights of several objects, or to the label.
+
+Order | Layout > Order, context menu, Object tab | Top, Move up, Move down, Bottom in the stack.
+
+Group | Layout > Group | Treat several objects as one.
+
+Rotate | Layout > Rotate | Rotate 90° clockwise/counter-clockwise or set 0°, 90°, 180°, 270°.
+
+Lock / Unlock | Context menu, Views > Management | Protect position.
+
+Adaptive | Context menu | Fit object to content.
+
+Apply | Layout > Apply | Apply to Follow-up page or Other Page.
+
+## 5.4 Exact positioning with Attributes 
+
+Right-click > Attributes(P) > Location lets you type Horizontal and Vertical position and Width/Height in millimetres. After typing a value press Tab so the field commits, then OK.
+
+## 5.5 Zoom and the grid 
+
+Use Views > Zoom or the status-bar −/+ to inspect small details; the rulers always show millimetres.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/variables-and-data/ -->
+# Chapter 6: Variables and Data
+
+Most label designs contain some fixed content (a shop name, a logo) and some content that changes from label to label (a serial number, a price, a barcode value). Supvan Editor handles the second kind through Data Type. Every text or barcode object has a Data Type setting in its Attributes dialog that decides where the object gets its content from.
+
+Note This chapter describes the Data Type options as they appear in the software. Only the dialog panes and their field names were inspected. Excel import was run end to end with a sample workbook (section 6.4).
+
+## 6.1 The Data Type dropdown 
+
+Select a text or barcode object, right-click it and choose Attributes(P). The Data Type dropdown offers exactly six entries:
+
+Data Type | What it does | Typical use
+
+Constant | The object holds fixed content that you type in. Every label prints the same value. | Shop name, address, fixed barcode
+
+Script Variable | Content comes from a script variable chosen in a Variable Name dropdown. | Values calculated by a script (not verified)
+
+Excel Import | Content comes from a spreadsheet you select with the Excel File: Select button. | Price lists, address labels, batch jobs
+
+SEQ | Content is a number that counts automatically from label to label. | Receipt numbers, serial numbers
+
+Object Variable | Content is taken from another object on the label. | Repeating a value in two places (not verified in detail)
+
+Named Variable | Content comes from a named variable defined in the document. | A value used in several objects (not verified in detail)
+
+[Figure] Figure 6.1 – The Data Type dropdown in the barcode Attributes dialog, listing all six types.
+
+## 6.2 Constant 
+
+Constant is the default and the simplest type. You type the value into the data field and it is printed unchanged on every label. For a barcode, the Constant pane contains the data entry field together with the barcode symbology settings.
+
+[Figure] Figure 6.2 – A barcode set to Data Type Constant.
+
+Warning The data of a barcode must not be empty. If you leave the data field blank (or the variable it points to produces no value), the editor shows an error message and the barcode cannot be accepted. Always enter at least one valid character. Each barcode symbology also has its own rules for allowed characters and length (for example, EAN-13 needs 12 or 13 digits).
+
+## 6.3 SEQ (automatic sequence numbers) 
+
+SEQ produces numbers that change from one label (or page) to the next. You can reach it in two ways: by inserting a SEQ object with Insert > SEQ (or the SEQ tool in the left Object panel), or by setting an existing text or barcode object to Data Type SEQ.
+
+[Figure] Figure 6.3 – The SEQ dialog with default values.
+
+The SEQ pane contains these fields:
+
+Field | Meaning
+
+Style | The numbering style. The value range is 0 to 999.
+
+Step | The amount added from one label to the next (for example 1).
+
+Start | The first number in the sequence.
+
+End | The last number. Together with Start and Step it determines how many labels are generated.
+
+Prefix | Fixed text placed before the number (for example NO-).
+
+Suffix | Fixed text placed after the number.
+
+Display Data | A read-only preview of how the current settings will look when printed.
+
+[Figure] Figure 6.4 – A barcode object with Data Type SEQ showing the same fields.
+
+Tip Watch the Display Data field while you change Prefix, Start or Step. It shows the first value that will be printed, so you can catch typos before previewing.
+
+The relationship between SEQ and page count is covered in Chapter 7; a worked example is Recipe 7 in Chapter 10.
+
+## 6.4 Excel Import 
+
+When Data Type is Excel Import, the pane shows an Excel File: Select button. Clicking it opens a standard Windows file dialog filtered to Excel files, where you pick the workbook. The sheet is then bound to the object as variable data. The same file dialog opens from the Excel tool in the left Object panel and from File > Import > Import Excel.
+
+[Figure] Figure 6.5 – The Excel Import pane with the "Excel File: Select" button.
+
+The Excel tool and File > Import > Import Excel run a two-step Import dialog: pick a sheet tab, optionally tick The first line is used as the title, tick the columns to keep, press Next, choose All rows or a Range such as 1,3,5-12, and press OK. The editor then creates a text object with one Column:value line per ticked column and one page per imported row (Section 4.11, Figures 4.15 – 4.19). After import the Variable panel lists the object under Object Variable.
+
+Note Verified with a 10-row sample workbook: 9 pages resulted with the first line as the title, and Print preview showed 1/9. Check the page count in Print preview before printing. Formatting cells as Text in Excel is still the safest way to keep leading zeros.
+
+## 6.5 Script Variable 
+
+The Script Variable pane contains a single Variable Name dropdown. It lists the script variables defined in the document. How script variables are created and what scripting language they use was not documented in any source the authors could find, so this guide does not describe it further (not verified).
+
+[Figure] Figure 6.6 – The Script Variable pane with its Variable Name dropdown.
+
+## 6.6 Object Variable and Named Variable 
+
+These two types link an object to a value that lives elsewhere. They are chosen from the Data Type dropdown in the same way as the others, and the available entries are shown in the Variable panel (next section). After an Excel import the imported text object appears under Object Variable in the Variable panel, named by the editor (for example Text 1 followed by the first imported value). Named Variable and Script Variable branches were empty in testing.
+
+## 6.7 The Variable panel 
+
+The vertical Variable tab on the right-hand side shows a tree with three branches:
+
+- Named Variable
+
+- Object Variable: lists each text object on the label by its name (for example an object called 文本2).
+
+- Script Variable
+
+The tree is the source for the matching Data Type entries in the Attributes dialog.
+
+[Figure] Figure 6.7 – The Variable panel with its three branches.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/multiple-pages-and-batches/ -->
+# Chapter 7: Multiple Pages and Batches
+
+A Supvan Editor document (.sef file) can contain many pages. Each page is one label design, and the right-hand panel lets you manage them. Multiple pages are how you print different labels in one job, or the same label many times.
+
+## 7.1 The Pages panel 
+
+The vertical tab labelled Preview on the right edge actually shows the page list (the panel header reads "Page"). It displays a numbered thumbnail for every page. Clicking a thumbnail jumps to that page.
+
+[Figure] Figure 7.1 – The Preview / Pages tab with page thumbnails and the New, Copy and Delete buttons.
+
+Element | Function
+
+Thumbnail | Numbered preview of the page. Click to open it.
+
+Repeat*N | The number of copies printed of that page. A new page starts at Repeat*1. Note that the number is copies per page, not a page number.
+
+New | Adds a new blank page.
+
+Copy | Duplicates the selected page, including its objects.
+
+Delete | Removes the selected page.
+
+Warning The first click on the canvas after switching pages can select all objects on the page. Pressing Delete at that moment removes everything. If it happens, press Ctrl+Z. Click an empty area of the canvas first and confirm the selection before deleting.
+
+## 7.2 Menu commands for pages 
+
+- Layout > New page and Layout > Delete page do the same as the New and Delete buttons.
+
+- Edit > Copy To > Follow-up page copies the selected object to every later page, keeping its position.
+
+- Edit > Copy To > Other Page copies the selected object to a page you choose.
+
+- Layout > Apply > Follow-up page / Other Page applies settings to later pages or another page (the exact properties applied were not verified).
+
+[Figure] Figure 7.2 – The Layout menu with New page, Delete page, Apply and other commands.
+
+Note Copy To does not remove the old object on the target pages. If you copy an updated logo to later pages, the previous logo may still sit underneath and has to be deleted on each page. Use the Object panel list to select precisely.
+
+## 7.3 Batches from Excel 
+
+For a batch of different labels (one per spreadsheet row), click Excel, choose the workbook, tick the columns and rows (Section 4.11). The editor makes one page per row. Check the page count in Print preview (the sample gave 1/9) before printing. Use a new document so existing pages are not mixed with the imported ones.
+
+## 7.4 Batches from SEQ 
+
+A SEQ object generates labels across its range. In the authors' test, a SEQ object with End set to 100 made Print preview show the page counter 1/1 (1/100), meaning one design page expanded to 100 printed labels. See Recipe 7 and Recipe 9 for the practical steps.
+
+Tip Use Repeat*N when you need N identical labels. Use SEQ when each label must be different. Combine them only after checking the result in Print preview.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/print-preview-and-printing/ -->
+# Chapter 8: Print Preview and Printing
+
+## 8.1 Print preview 
+
+Choose File > Print preview. The preview opens in a separate window titled "Print preview". It shows each page as it will print, including rotation.
+
+[Figure] Figure 8.1 – The Print preview window with its top toolbar and the page counter at the bottom left.
+
+Control | Function
+
+Home | Jump to the first page.
+
+Previous page | Go back one page.
+
+Next page | Go forward one page.
+
+The last page | Jump to the last page.
+
+Zoom - / + | Zoom out or in (starts at 100%).
+
+Print | Sends the job to the printer.
+
+Close | Closes the preview and returns to the editor.
+
+Page counter (bottom left) | Shows the current page out of the total, for example 4/25, or 1/1 (1/100) for a SEQ range.
+
+Warning The Print button inside the preview window prints for real. Use Close, not Print, when you only want to check the layout. The same applies to File > Print and the large printer icon at the top left of the ribbon.
+
+## 8.2 Printing 
+
+The authors deliberately did not print during testing, so this section is general and every dialog-specific detail is marked not verified.
+
+- Install the printer driver, available from the vendor download page at global.supvan.com/pages/download (it lists the T50M Pro PC Editor and a driver archive).
+
+- Connect the T50 Pro to the PC and switch it on.
+
+- Start Supvan Editor. The status bar at the bottom should show Current printer model: T50 Pro. If it does not, check the connection and driver.
+
+- Insert the correct cassette and match it in the Media dialog (the Read(R) button reads the cassette from the printer; not verified).
+
+- Open Print preview and check every page.
+
+- Print using File > Print. The options in the print dialog (range, copies, density) were not verified.
+
+Note Third-party reverse-engineering projects describe the T50 as a 203 dpi thermal printer with a 384-dot head and density levels 0 to 9. This is unofficial information and is not confirmed for the Editor software.
+
+Tip The status bar also shows Printed qty. Use it together with the page counter in Print preview to confirm how many labels a job will produce.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/saving-and-importing/ -->
+# Chapter 9: Saving, Opening and Importing
+
+## 9.1 File menu 
+
+[Figure] Figure 9.1 – The File menu.
+
+Command | Shortcut | Function
+
+New | Ctrl+N | Creates a new document.
+
+Open | Ctrl+O | Opens an existing .sef file (the dialog may take several seconds to appear).
+
+Import | | Submenu, see 9.3.
+
+Save | Ctrl+S | Saves the document as a .sef file.
+
+Save as | | Saves under a new name.
+
+Settings(M)... | | Opens the Media option dialog.
+
+Print preview(P)... | | Opens the preview window.
+
+Print(P)... | | Prints (not tested).
+
+Recent files | | Submenu of recently opened files.
+
+Exit | | Closes the editor.
+
+## 9.2 The .sef file 
+
+Supvan Editor documents use the extension .sef. A .sef file stores all pages, objects and media settings. No public specification of the format was found, so other programs cannot be expected to open it.
+
+Tip Keep a master copy of any important template and use Save as for variations. Use File > New for experiments and close without saving.
+
+## 9.3 Import 
+
+File > Import offers four entries: Import Excel, Import Word, Import TXT and Import PDF.
+
+[Figure] Figure 9.2 – The File > Import submenu.
+
+Note Import Excel is verified (Section 4.11). Import TXT was tried with a plain .txt file: it opened an Excel-filtered file dialog and then reported "The file format is not supported", and a later attempt showed the Import dialog with an empty preview. Treat TXT as not working in this version; paste text into a Text object instead. Import Word and Import PDF were not exercised.
+
+## 9.4 Export 
+
+No export to image or PDF was found in the File menu. If you need a picture of a label, use Print preview and a screenshot tool (this is a workaround, not a feature of the software).
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/recipes/ -->
+# Chapter 10: Recipes
+
+The ten recipes below build a demo grocery receipt label for the fictitious shop FRESHMART (address: 12 Sample Street, barcode EAN 4006381333931). Each recipe stands alone, but they follow a natural order. Allow 3 to 5 seconds after each click, because the editor redraws slowly.
+
+[Figure] Figure 10.1 – The finished FRESHMART demo label in the main window.
+
+## Recipe 1: Set up media and orientation 
+
+Goal: Choose the label type, size and orientation before designing.
+
+- Click the Media group in the ribbon, or choose File > Settings(M).... Wait several seconds for the Media option dialog.
+
+- On the Media tab, click a Type tile (for example Solid Label).
+
+- Pick the cassette code in the Size dropdown (for example T53135E). If the printer is connected, Read(R) can read the cassette.
+
+- For labels that allow it, set Length in mm or use Auto(A). Auto is greyed out for fixed-size labels.
+
+- Switch to the Layout tab and set the margins (1.5 / 1.5 / 1.0 / 1.0 mm were seen) and choose Horizontal or Vertical orientation.
+
+- Click OK.
+
+[Figure] Figure 10.2 – Media tab with type tiles, size, and length.
+
+[Figure] Figure 10.3 – Layout tab with margins and orientation.
+
+## Recipe 2: Add a title with the quick Text tool 
+
+Goal: Place the shop name FRESHMART at the top of the label.
+
+- Click the Text (A) tool in the left Object panel or the quick tool row, or choose Insert > Text.
+
+- Click on the canvas near the top of the label.
+
+- Type FRESHMART.
+
+- Press Escape or click elsewhere to leave edit mode.
+
+- Select the object and use A+ / A- in the Text group of the ribbon to resize, and the Bold button for emphasis.
+
+[Figure] Figure 10.4 – Right-click menu of a text object, with Attributes at the bottom.
+
+Tip Use A+ / A- instead of typing a number into the font size box, which is unreliable. The new object is named in Chinese by default (for example 文本1).
+
+## Recipe 3: Draw a divider line 
+
+Goal: Separate the header from the item list.
+
+- Choose Straight line in the left panel or Insert > Line.
+
+- Press and drag across the label under the title.
+
+- Open Attributes (right-click the line) and adjust the line weight on the Fill tab (for example 2 pt) and the position on the Location tab.
+
+Note Holding Shift while dragging may not keep a line straight in this editor; use the Location tab to set exact values instead.
+
+## Recipe 4: Insert a date and time 
+
+Goal: Print the issue date and time on the receipt.
+
+- Choose Insert > Date and Time or the Date and Time tool in the left panel.
+
+- In the dialog, choose the format you want.
+
+- Confirm with OK (the button may appear as 确定).
+
+- The object lands at the top-left corner of the label. Drag it into position or use Attributes > Location (Recipe 8).
+
+[Figure] Figure 10.5 – The Date and Time dialog.
+
+## Recipe 5: Insert and fill a table 
+
+Goal: List items and prices in a grid.
+
+- Choose Insert > Table, the Table tool, or the Table icon in the quick tool row.
+
+- In the new-table dialog, enter the number of rows and columns.
+
+- Confirm. The table appears at the top-left corner.
+
+- Double-click a cell and type the content (for example Apples and 2.49).
+
+- With the table selected, use the Table menu: Insert, Delete, Row height, Column width, Merge cells, Split cells, Table attributes.
+
+- Right-click the table to open its context menu, where Attributes offers further settings.
+
+[Figure] Figure 10.6 – The new table dialog.
+
+[Figure] Figure 10.7 – Right-click menu of a table.
+
+Note The Table menu items are greyed out unless a table is selected.
+
+## Recipe 6: Add an EAN-13 barcode 
+
+Goal: Print a scannable barcode with the number 4006381333931.
+
+- Choose Insert > Bar Code or the Bar Code tool, then click or drag on the canvas.
+
+- Open the barcode Attributes and select the symbology EAN-13.
+
+- With Data Type Constant, enter 4006381333931 in the data field.
+
+- Confirm. If the data is empty or invalid, an error appears; correct it and confirm again.
+
+- Place the barcode with Attributes > Location or by dragging.
+
+[Figure] Figure 10.8 – Barcode dialog with EAN-13 selected.
+
+Warning Always test-scan a printed barcode before using it in production.
+
+## Recipe 7: Add an auto-incrementing receipt number with SEQ 
+
+Goal: Number receipts NO-001, NO-002 and so on.
+
+- Choose Insert > SEQ.
+
+- Set Prefix to NO-, Start to 1, Step to 1 and End to the last number you need (for example 100).
+
+- Check Display Data to see the first value.
+
+- Confirm and place the object.
+
+- Open File > Print preview. For End=100 the page counter reads 1/1 (1/100). Close the preview.
+
+[Figure] Figure 10.9 – The SEQ dialog filled with prefix, start, step and end.
+
+## Recipe 8: Move or position an object precisely 
+
+Goal: Put an object at exact coordinates on the label.
+
+- Click the object. If another object lies on top, select it from the Object panel list instead.
+
+- Right-click and choose Attributes(P).
+
+- Open the Location tab.
+
+- Enter Position (Horizontal and Vertical, in mm) and, if needed, Size (Width and Height; tick Keep horizontal and vertical ratio to preserve proportions) and Rotate (0, 90, 180 or 270).
+
+- Confirm.
+
+[Figure] Figure 10.10 – The Location tab of an Attributes dialog.
+
+Tip Dragging a selected object moves that object, even if you grab it over another one. Use this to your advantage but check the result.
+
+## Recipe 9: Make 25 copies or pages and use Copy To > Follow-up page 
+
+Goal: Create 25 pages that share the same shop header.
+
+- Complete page 1 and open the Preview (Pages) tab.
+
+- Click Copy 24 times to reach 25 pages, or raise Repeat*N if you only need identical copies of one page.
+
+- To add a new shared object (for example a logo) later: place it on page 1, select it, then choose Edit > Copy To > Follow-up page (or right-click > Copy To).
+
+- Click each later page and remove any outdated duplicate (see the warning in Chapter 7).
+
+- Check the page count in Print preview.
+
+Warning After switching pages, click empty canvas first and confirm exactly one object is selected before pressing Delete.
+
+## Recipe 10: Preview before printing 
+
+Goal: Check every page without wasting labels.
+
+- Choose File > Print preview(P)....
+
+- Check page 1, then use Next page or The last page to step through.
+
+- Use zoom - / + to inspect small text and barcodes.
+
+- Note the page counter at the bottom left.
+
+- Click Close. Do not click Print unless you want to print.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/shortcuts-and-quirks/ -->
+# Chapter 11: Tips, Shortcuts and Known Quirks
+
+## 11.1 Keyboard shortcuts 
+
+Shortcut | Action
+
+Ctrl+N | New document
+
+Ctrl+O | Open
+
+Ctrl+S | Save
+
+Ctrl+Z | Undo
+
+Ctrl+R | Redo. The Edit menu lists Ctrl+Y; Ctrl+R was also observed to work.
+
+Ctrl+A | Select all objects (inside text edit mode: select all text)
+
+Ctrl+C / Ctrl+X / Ctrl+V | Copy / Cut / Paste
+
+Ctrl+F | Find
+
+Ctrl+H | Replace
+
+Escape | Close menus and dialogs, leave text edit mode (press twice to close submenus)
+
+## 11.2 Tips 
+
+- Use the Views > Toolbar submenu to switch the ribbon groups Media, Text, Layout, Table and DIY on or off. The group layout shifts when you toggle Media, so look before clicking.
+
+- Use Views > Zoom for close-up work on small labels.
+
+- Use the Object panel to select, reorder, or delete objects hidden behind others.
+
+- Use Add to favorites (context menu or Favorites tab) to reuse objects.
+
+- Rotate via Layout > Rotate or Attributes > Location > Rotate, not from the Text group.
+
+[Figure] Figure 11.1 – Views > Toolbar lets you show or hide ribbon groups.
+
+## 11.3 Known quirks 
+
+- Slow redraws. Wait 3 to 5 seconds after a click before the next one. Dialogs can take 5 to 8 seconds to open and the title bar goes blank while a modal dialog is open. Extra clicks while waiting can toggle things.
+
+- Drag moves the selected object. If an object is selected and you drag over another object, the selected one moves.
+
+- Partly Chinese dialogs. Some dialogs show OK and Cancel as 确定 and 取消, and some Text tab labels are in Chinese. The Help > Language entry may offer a language choice (not verified).
+
+- Chinese default names. New objects get names such as 文本1.
+
+- Top-left landing. Objects created from dialogs (Date and Time, Table) land at the top-left corner of the label. Drag them, or use Attributes > Location.
+
+- First click after page switch. It can select all objects. Click empty canvas and verify.
+
+- Font size box. Typing a size is unreliable; use A+ and A-.
+
+- Big decorative frames. A frame object on top may capture clicks meant for text; use the Object panel.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/troubleshooting/ -->
+# Chapter 12: Troubleshooting
+
+Problem | Likely cause | Fix
+
+Nothing happens after a click | The editor is slow to redraw | Wait 3 to 5 seconds. Do not click repeatedly.
+
+A dialog (Media, Open) does not appear | Dialogs can take 5 to 8 seconds | Wait. A blank title bar means a modal dialog is open.
+
+Status bar does not show "Current printer model: T50 Pro" | Printer off, not connected, or driver missing | Switch on and connect the printer; install the driver from the vendor download page; restart the editor.
+
+Barcode shows an error | Data is empty or invalid for the symbology | Enter valid data (EAN-13 needs 12 or 13 digits) and confirm again.
+
+Barcode will not scan | Too small, low contrast, wrong symbology | Enlarge it, check data and symbology, and test with a real scan (not verified further).
+
+Wrong label size in the preview | Media setting does not match the cassette | Open File > Settings and select the correct Type and Size, or use Read(R).
+
+Object not where you expect | Objects from dialogs land at top-left | Drag it or set Attributes > Location.
+
+Cannot select the object you want | Another object (often a frame) is on top | Select it from the Object panel or move the frame with Order > Bottom.
+
+Everything on a page was deleted | First click after switching page selected all objects | Press Ctrl+Z at once. Next time click empty canvas first.
+
+Redo with Ctrl+Y does nothing | The shortcut shown in the menu differs from behaviour | Use Ctrl+R or Edit > Redo.
+
+Font size does not change when typed | The size box is unreliable | Use A+ / A-.
+
+Table menu items are greyed | No table selected | Click the table first.
+
+Rotate cannot be found in the Text group | It lives in another menu | Use Layout > Rotate or Attributes > Location.
+
+Too many or too few labels printed | Repeat*N, SEQ range and page count combine | Check the page counter in Print preview before printing.
+
+Excel data not appearing | Wrong sheet tab, columns unticked, or a Range that excludes the rows | Re-run the Excel tool, pick the right tab, tick the columns, and choose All rows. Check Print preview for the page count.
+
+Cannot export to PDF or image | No such feature found | Use Print preview and a screenshot tool.
+
+Mixed Chinese and English text in dialogs | Partial localization | Try Help > Language (not verified); otherwise use this manual's mapping 确定 = OK, 取消 = Cancel.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/glossary/ -->
+# Appendix A: Glossary
+
+**Attributes**: The properties dialog of an object, opened from the right-click menu. Includes the Location tab and Data Type.
+
+**Bar Code**: An object that encodes data as a machine-readable pattern.
+
+**Canvas**: The central work area where the label is drawn.
+
+**Cassette**: The tape cartridge loaded into the printer; its size code (for example T53135E) is chosen in the Media dialog.
+
+**Constant**: A Data Type with fixed content.
+
+**Copy To**: Edit command that copies an object to the Follow-up page or Other Page.
+
+**Data Type**: The setting that decides where an object's content comes from (six choices).
+
+**Decorative Frame**: A border-style object inserted around label content.
+
+**Display Data**: A preview field in the SEQ pane.
+
+**EAN-13**: A 13-digit retail barcode symbology.
+
+**Excel Import**: A Data Type that takes content from a spreadsheet.
+
+**Favorites**: A panel storing reusable objects.
+
+**Follow-up page**: Any page after the current one.
+
+**Label**: One printed piece; in the editor, one page.
+
+**Location**: The Attributes tab for position, size and rotation.
+
+**Media**: The label type, size and length chosen in the Media option dialog.
+
+**Named Variable**: A Data Type that uses a named document variable.
+
+**Object**: Any element on the label: text, line, barcode, table, picture.
+
+**Object Variable**: A Data Type that takes content from another object.
+
+**Orientation**: Horizontal or Vertical layout of the label.
+
+**Page**: One label design in the document.
+
+**Prefix / Suffix**: Fixed text before or after a SEQ number.
+
+**Print preview**: A separate window showing the pages as they will print.
+
+**Repeat*N**: The number of copies of a page to print.
+
+**Ribbon**: The toolbar groups below the menu bar.
+
+**.sef**: The Supvan Editor document file extension.
+
+**Script Variable**: A Data Type referencing a script variable by name.
+
+**SEQ**: A sequence number generator with Style, Step, Start, End, Prefix and Suffix.
+
+**Symbol**: A pictogram object from the Symbol dialog.
+
+**T50 Pro / T50M Pro**: The handheld label printers this editor is used with.
+
+**Variable panel**: The right-hand tree of Named, Object and Script variables.
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/menu-reference/ -->
+# Appendix B: Complete Menu Reference
+
+## File 
+
+[Figure] Figure B.1: File menu.
+
+Item | Notes
+
+New | Ctrl+N
+
+Open | Ctrl+O
+
+Import | Import Excel, Import Word, Import TXT, Import PDF
+
+Save | Ctrl+S
+
+Save as | Save under a new name
+
+Settings(M)... | Media option dialog
+
+Print preview(P)... | Preview window
+
+Print(P)... | Prints; not tested
+
+Recent files | Submenu
+
+Exit | Quit
+
+## Edit 
+
+[Figure] Figure B.2: Edit menu.
+
+Item | Notes
+
+Undo | Ctrl+Z
+
+Redo | Menu lists Ctrl+Y; Ctrl+R observed to work
+
+All | Ctrl+A
+
+Copy / Cut / Paste | Ctrl+C / Ctrl+X / Ctrl+V
+
+Copy To | Other Page, Follow-up page
+
+Delete | Delete selection
+
+Find | Ctrl+F
+
+Replace | Ctrl+H
+
+Invert colors | Not verified in detail
+
+## Views 
+
+[Figure] Figure B.3: Views menu.
+
+Item | Notes
+
+Toolbar | Media, Text, Layout, Table, DIY (show or hide ribbon groups)
+
+Label size | Checked by default
+
+Zoom | 500% down through 400%, 300%, 200%, 175% and smaller
+
+Management | Rename, Add to favorites, Lock, Unlock
+
+## Insert 
+
+[Figure] Figure B.4: Insert menu.
+
+Group | Items
+
+Text objects | Text, Arrange Text, Bar Code, Decorative Frame, Table
+
+Drawing | Line, Shape, Picture
+
+Special | Symbol, Date and Time, SEQ
+
+## Layout 
+
+Item | Notes
+
+New page / Delete page | Add or remove a page
+
+Align | Top, Center in vertical, Bottom, Left, Center in horizontal, Right; plus a second set relative to the label
+
+Order | Top, Move up, Bottom, Move down
+
+Apply | Follow-up page, Other Page
+
+Rotate | Rotate 90 degrees clockwise, Rotate 90 degrees counterclockwise, 0, 90, 180, 270 degrees
+
+Group | Group selected objects
+
+## Table 
+
+[Figure] Figure B.5: Table menu.
+
+Item | Notes
+
+Insert | Insert row or column (not verified in detail)
+
+Delete | Delete row or column (not verified in detail)
+
+Row height | Set row height
+
+Column width | Set column width
+
+Merge cells | Merge selected cells
+
+Split cells | Split a cell
+
+Table attributes | Enabled only with a table selected
+
+## Help 
+
+[Figure] Figure B.6: Help menu.
+
+Item | Notes
+
+Version update | Not verified
+
+About | Not verified
+
+Language | Not verified
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/sources/ -->
+# Appendix C: Sources and Further Reading
+
+Note This is an unofficial community manual. It is based on hands-on use of the software and on public web sources. No official public manual for the T50 Pro Editor's Excel, SEQ and variable features was found. The links below were not all verified, and third-party sources may not match this software version.
+
+- Vendor download page (editor and driver): https://global.supvan.com/pages/download
+
+- Vendor services page listing SupvanEditor(E) (reported version 2.4.25): https://www.supvan.com/en/services4
+
+- T50M Pro manual on ManualsLib (unverified): https://www.manualslib.com/manual/4573939/Supvan-T50m-Pro.html
+
+- Product page on manuals.plus (unverified): https://manuals.plus/asin/B0CL48W4MZ
+
+- Sister product manual, TP80E software (different product, concepts only): https://tml.lt/en/wp-content/uploads/2019/02/Software_Manual-TP80E.pdf
+
+- Third-party protocol notes (unofficial): github.com/zpan45/t50-windows-driver and github.com/zlight-GA106/T50LabelPrinter
+
+---
+
+<!-- https://karmitp98.github.io/supvan-editor-manual/manual/index-of-terms/ -->
+# Appendix D: Index
+
+- A+ / A- buttons – Ch. 10, 11
+
+- Attributes – Ch. 6, 10
+
+- Barcode – Ch. 6, 10
+
+- Constant – Ch. 6
+
+- Copy To – Ch. 7, 10
+
+- Data Type – Ch. 6
+
+- Date and Time – Ch. 10
+
+- Display Data – Ch. 6
+
+- EAN-13 – Ch. 10
+
+- Excel Import – Ch. 6, 7, 9
+
+- Favorites – Ch. 11
+
+- Find and Replace – Ch. 11
+
+- Follow-up page – Ch. 7, 10
+
+- Import (Word, TXT, PDF) – Ch. 9
+
+- Layout menu – Ch. 7
+
+- Location – Ch. 10
+
+- Media – Ch. 10
+
+- Named Variable – Ch. 6
+
+- Object Variable – Ch. 6
+
+- Orientation – Ch. 10
+
+- Page counter – Ch. 7, 8
+
+- Pages panel – Ch. 7
+
+- Print – Ch. 8
+
+- Print preview – Ch. 8, 10
+
+- Quirks – Ch. 11
+
+- Recipes – Ch. 10
+
+- Repeat*N – Ch. 7
+
+- Rotate – Ch. 10, 11
+
+- Save / .sef – Ch. 9
+
+- Script Variable – Ch. 6
+
+- SEQ – Ch. 6, 7, 10
+
+- Shortcuts – Ch. 11
+
+- Table – Ch. 10
+
+- Troubleshooting – Ch. 12
+
+- Variable panel – Ch. 6
