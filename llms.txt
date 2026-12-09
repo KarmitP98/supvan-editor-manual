@@ -1,6 +1,6 @@
 # Supvan Editor User Manual (unofficial)
 
-> Free, unofficial, screenshot-based manual for SupvanEditor(E), the Windows label designer for the SUPVAN T50 Pro printer. Covers the interface, media setup, 14 object types (text, barcodes/QR, tables, images, dates, SEQ numbering, shapes, Excel import), variables, multi-page batches, print preview, recipes and troubleshooting. Not affiliated with the manufacturer.
+> Free, unofficial, screenshot-based manual for SupvanEditor(E), the Windows label designer for the SUPVAN T50 Pro printer. Covers the interface, media setup, 15 tools in the Object panel (text, barcodes/QR, tables, images, dates, SEQ numbering, shapes, Excel import), variables, multi-page batches, print preview, recipes and troubleshooting. Not affiliated with the manufacturer.
 
 Key facts: file type .sef; Excel import creates one page per row; barcode types CODE39, CODE93, CODE128, Codabar, ITF, UPC-A, UPC-E, EAN-8, EAN-13, QR CODE, Data Matrix, PDF417; TXT import was rejected in testing; the print dialog was never exercised.
 
